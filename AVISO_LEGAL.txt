@@ -3,7 +3,7 @@ AVISO LEGAL - JNX
 O JNX e uma compilacao gratuita de programas de terceiros (homebrews) para o Nintendo Switch.
 Se voce pagou por este pacote, voce foi enganado.
 
-- O JNX nao contem sigpatches, chaves, firmwares, jogos, ROMs ou qualquer arquivo protegido por direitos autorais.
+- O JNX nao contem chaves, firmwares, jogos, ROMs ou qualquer arquivo protegido por direitos autorais.
 - O JNX nao detem direitos sobre os componentes incluidos. Todo o credito pertence aos seus respectivos autores,
   e cada componente segue a sua propria licenca. Se um autor pedir a remocao de um arquivo, ele sera removido.
 - O JNX nao incentiva a pirataria. Apoie os desenvolvedores comprando seus jogos.

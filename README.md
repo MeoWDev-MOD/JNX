@@ -1,6 +1,6 @@
 <p align="center"><img src="images/logo.png" width="180" alt="JNX"></p>
 
-# JNX 23.5.0-0
+# JNX 23.5.0-1
 
 🌐 **[Read in English](README.en.md)**
 
@@ -9,7 +9,7 @@ Se você pagou por ele, você foi enganado.
 
 ## Download
 
-Baixe o `JNX-23.5.0-0.zip` na aba [**Releases**](../../releases/latest) e extraia **todo o conteúdo na raiz do cartão SD**.
+Baixe o `JNX-23.5.0-1.zip` na aba [**Releases**](../../releases/latest) e extraia **todo o conteúdo na raiz do cartão SD**.
 
 ## Instalação
 
@@ -25,13 +25,13 @@ Baixe o `JNX-23.5.0-0.zip` na aba [**Releases**](../../releases/latest) e extrai
 
 ## O que vem no pacote
 
-Atmosphère 1.12.2, Hekate 6.5.5 + Nyx (pt-BR), JNX Updater 3.0, Sphaira, AIO Switch Updater, Goldleaf, Checkpoint, JKSV,
-NX-Shell, NX-Activity-Log, Ultrahand, sys-clk, Status Monitor, EdiZon, emuiibo, Mission Control, sys-con e TegraExplorer,
+Atmosphère 1.12.2, Hekate 6.5.5 + Nyx (pt-BR), JNX Updater 3.8, Sphaira, AIO Switch Updater, Goldleaf, Checkpoint, JKSV,
+NX-Shell, NX-Activity-Log, Ultrahand, sys-clk, Status Monitor, EdiZon, emuiibo, Mission Control, sys-con, Nexus Manager e TegraExplorer,
 entre outros.
 
 ## Aviso
 
-O JNX **não** contém sigpatches, chaves, firmwares, jogos nem ROMs, e não instala nada disso.
+O JNX **não** contém chaves, firmwares, jogos nem ROMs.
 Leia o [AVISO_LEGAL.txt](AVISO_LEGAL.txt). Modificar o console pode anular a garantia e, se for usado online
 com CFW, existe risco de banimento.
 
