@@ -1,6 +1,6 @@
 <p align="center"><img src="images/logo.png" width="180" alt="JNX"></p>
 
-# JNX 23.5.0-1
+# JNX 23.5.0-2
 
 🌐 **[Ler em português](README.md)**
 
@@ -9,7 +9,7 @@ If you paid for it, you were scammed.
 
 ## Download
 
-Download `JNX-23.5.0-1.zip` from the [**Releases**](../../releases/latest) tab and extract **all of its contents to the root of the SD card**.
+Download `JNX-23.5.0-2.zip` from the [**Releases**](../../releases/latest) tab and extract **all of its contents to the root of the SD card**.
 
 ## Installation
 
@@ -25,7 +25,7 @@ Download `JNX-23.5.0-1.zip` from the [**Releases**](../../releases/latest) tab a
 
 ## What is in the pack
 
-Atmosphère 1.12.2, Hekate 6.5.5 + Nyx (pt-BR), JNX Updater 3.8, Sphaira, AIO Switch Updater, Goldleaf, Checkpoint, JKSV,
+Atmosphère 1.12.2, Hekate 6.5.5 + Nyx (pt-BR), JNX Updater 3.8.1, Sphaira, AIO Switch Updater, Goldleaf, Checkpoint, JKSV,
 NX-Shell, NX-Activity-Log, Ultrahand, sys-clk, Status Monitor, EdiZon, emuiibo, Mission Control, sys-con, Nexus Manager and TegraExplorer,
 among others.
 
