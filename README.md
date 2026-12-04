@@ -1,6 +1,6 @@
 <p align="center"><img src="images/logo.png" width="180" alt="JNX"></p>
 
-# JNX 23.5.0-2
+# JNX 23.5.0-3
 
 🌐 **[Read in English](README.en.md)**
 
@@ -9,7 +9,7 @@ Se você pagou por ele, você foi enganado.
 
 ## Download
 
-Baixe o `JNX-23.5.0-2.zip` na aba [**Releases**](../../releases/latest) e extraia **todo o conteúdo na raiz do cartão SD**.
+Baixe o `JNX-23.5.0-3.zip` na aba [**Releases**](../../releases/latest) e extraia **todo o conteúdo na raiz do cartão SD**.
 
 ## Instalação
 
@@ -18,14 +18,13 @@ Baixe o `JNX-23.5.0-2.zip` na aba [**Releases**](../../releases/latest) e extrai
 3. Inicie o `payload.bin` (por modchip ou modo RCM).
 4. No menu do Hekate escolha:
    - **Desbloqueado**: usa uma cópia do sistema no SD (recomendado, protege o sistema original).
-   - **Semi-Desbloqueado**: usa o sistema original com os homebrews.
    - **Sistema Original**: inicia o Switch como de fábrica.
 5. Para criar o emuMMC: Hekate > Opções do emuMMC > Criar emuMMC. Faça um backup do NAND antes.
 6. Mude o idioma do console para "Português (Brasil)": os homebrews seguem o idioma do sistema.
 
 ## O que vem no pacote
 
-Atmosphère 1.12.2, Hekate 6.5.5 + Nyx (pt-BR), JNX Updater 3.8.1, Sphaira, AIO Switch Updater, Goldleaf, Checkpoint, JKSV,
+Atmosphère 1.12.2, Hekate 6.5.5 + Nyx (pt-BR), JNX Updater 3.8.2, Sphaira, AIO Switch Updater, Goldleaf, Checkpoint, JKSV,
 NX-Shell, NX-Activity-Log, Ultrahand, sys-clk, Status Monitor, EdiZon, emuiibo, Mission Control, sys-con, Nexus Manager e TegraExplorer,
 entre outros.
 
