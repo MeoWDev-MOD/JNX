@@ -8,7 +8,7 @@
   <a href="../../releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/MeoWDev-MOD/JNX/total?label=downloads&color=5a3cf0"></a>
   <a href="../../graphs/contributors"><img alt="Contribuidores" src="https://img.shields.io/github/contributors/MeoWDev-MOD/JNX?label=contribuidores&color=a78bfa"></a>
   <a href="../../issues"><img alt="Issues" src="https://img.shields.io/github/issues/MeoWDev-MOD/JNX?label=issues&color=c026d3"></a>
-  <a href="AVISO_LEGAL.txt"><img alt="Licenças: de cada autor" src="https://img.shields.io/badge/licen%C3%A7as-de%20cada%20autor-6b7280"></a>
+  <a href="LICENSE"><img alt="Licença GPLv3" src="https://img.shields.io/badge/licen%C3%A7a-GPLv3-2563eb"></a>
 </p>
 
 <p align="center">
@@ -73,9 +73,11 @@ Abra o **JNX Updater**, vá na aba **Pacote JNX**, toque primeiro em **Atualizar
 
 O JNX é **livre de pirataria**: não contém chaves, firmwares, jogos, ROMs nem qualquer arquivo protegido por direitos autorais. Use os programas só com jogos e arquivos que são seus e apoie os desenvolvedores comprando os jogos. O projeto não é afiliado à Nintendo. Leia o [AVISO_LEGAL.txt](AVISO_LEGAL.txt).
 
-## 🙏 Créditos
+## 🙏 Créditos e licença
 
 Todos os componentes são projetos de terceiros, cada um com seu autor e sua licença, e o crédito pertence a eles. Se um autor pedir a remoção de um arquivo, ele será removido.
+
+O JNX é distribuído sob a licença [GPLv3](LICENSE). Cada programa incluído no pacote continua com a licença do seu próprio autor, e a GPLv3 não dá direito de usar o nome e o logo da Tech MeoW.
 
 ## 💜 Apoie o JNX
 
