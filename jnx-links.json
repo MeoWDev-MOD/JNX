@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": 3,
+ "revision": 5,
  "motd": {
   "enabled": false,
   "message": ""
@@ -27,6 +27,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01000320000cc000.jpg",
    "check": {
     "file": "01000320000CC000/romfs/NX32/EUen/autogen/splash_screen/texture.bin.szs",
     "size": 1894439
@@ -42,6 +43,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100d82015774000.jpg",
    "check": {
     "file": "0100D82015774000/romfs/Data/StreamingAssets/Languages/pt-BR.txt",
     "size": 1018218
@@ -57,6 +59,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01007f600d1b8000.jpg",
    "check": {
     "file": "01007F600D1B8000/romfs/localization.csv",
     "size": 921202
@@ -72,6 +75,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100b28003440000.jpg",
    "check": {
     "file": "0100B28003440000/romfs/Data/resources.assets",
     "size": 2563720
@@ -87,6 +91,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100300012f2a000.jpg",
    "check": {
     "file": "0100300012F2A000/romfs/Data/StreamingAssets/aa/Switch/sharedglobal_assets_all_43f20bec0f297e3961ab08b541e6da76.bundle",
     "size": 7190227
@@ -102,6 +107,7 @@
    "desc": "Funcionando na versão 1.0.0 do jogo",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100c4e004406000.jpg",
    "check": {
     "file": "0100C4E004406000/romfs/Data/StreamingAssets/Switch/battle",
     "size": 3615000
@@ -117,6 +123,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010092c01c202000.jpg",
    "check": {
     "file": "010092c01c202000/romfs/dialogue_english.ini",
     "size": 92457
@@ -132,6 +139,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100c22021b48000.jpg",
    "check": {
     "file": "0100C22021B48000/romfs/Data/StreamingAssets/aa/Switch/localization-string-tables-english(en)_assets_all.bundle",
     "size": 694376
@@ -147,6 +155,7 @@
    "desc": "Funcionando na versão 1.0.3",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010089B00D09C000.jpg",
    "check": {
     "file": "010089B00D09C000/romfs/Data/StreamingAssets/AssetBundles/Switch/operation_guide",
     "size": 166406327
@@ -162,6 +171,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01001b7012214000.jpg",
    "check": {
     "file": "01001B7012214000/romfs/Data/resources.assets",
     "size": 1001232
@@ -177,6 +187,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01008810231ca000.jpg",
    "check": {
     "file": "01008810231CA000/romfs/Data/StreamingAssets/aa/catalog.bin",
     "size": 21704
@@ -192,6 +203,7 @@
    "desc": "Necessário estar no update 3.0.3",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01006f8002326000.jpg",
    "check": {
     "file": "01006F8002326000/romfs/Message/TalkNNpc_USen.sarc.zs",
     "size": 2193915
@@ -207,6 +219,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/05450b00ba020000.jpg",
    "check": {
     "file": "05450B00BA020000/romfs/lang/portugues.ini",
     "size": 46287
@@ -222,6 +235,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100a4d0146b2000.jpg",
    "check": {
     "file": "0100A4D0146B2000/romfs/locdoc.csv",
     "size": 629840
@@ -237,6 +251,7 @@
    "desc": "Funcionando no update 1.0.1",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100A09025938000.jpg",
    "check": {
     "file": "0100A09025938000/romfs/Data/sharedassets0.assets",
     "size": 8699808
@@ -252,6 +267,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010070f0233d2000.jpg",
    "check": {
     "file": "010070F0233D2000/romfs/Data/data.unity3d",
     "size": 264356346
@@ -267,6 +283,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01004a2013ace000.jpg",
    "check": {
     "file": "01004A2013ACE000/romfs/Data/data.unity3d",
     "size": 25023621
@@ -282,6 +299,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010081500ea1e000.jpg",
    "check": {
     "file": "010081500EA1E000/romfs/XXL3Resources/_CookingSwitch/Texts/Names~GAM.csv.LocalText.gen.EN",
     "size": 411
@@ -297,6 +315,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100f46011b50000.jpg",
    "check": {
     "file": "0100F46011B50000/romfs/XXL1Resources/_Cooking/Texts/Achievements.csv.LocalText.gen.EN",
     "size": 3716
@@ -312,6 +331,7 @@
    "desc": "Funcionando com o update 1.0.1 do jogo",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01007300020fa000.jpg",
    "check": {
     "file": "01007300020FA000/romfs/ui/ui.pkz",
     "size": 87444800
@@ -327,6 +347,7 @@
    "desc": "Funciona na versão 1.0.3",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01003070146fe000.jpg",
    "check": {
     "file": "01003070146fe000/romfs/Data/resources.assets",
     "size": 54339248
@@ -342,6 +363,7 @@
    "desc": "Funcionando na versão 1.0.0",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100d9d00ee8c000.jpg",
    "check": {
     "file": "0100d9d00ee8c000/exefs/main",
     "size": 6302674
@@ -357,6 +379,7 @@
    "desc": "Funcionando na versão 1.3",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01000f9020cd4000.jpg",
    "check": {
     "file": "01000f9020cd4000/romfs/Data/StreamingAssets/aa/Embed/00aa5eb0672251d06ff5cdfe17305e53.bundle",
     "size": 8272
@@ -372,6 +395,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010095e018944000.jpg",
    "check": {
     "file": "010095e018944000/romfs/Saves/Text_EN/strCombineAll.xml.e",
     "size": 3621360
@@ -387,6 +411,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100544020572000.jpg",
    "check": {
     "file": "0100544020572000/romfs/Motor/ReleasePackage/KIDS_PLATFORM_NX/release/root.rdb",
     "size": 6230960
@@ -402,6 +427,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100bdf015760000.jpg",
    "check": {
     "file": "0100bdf015760000/romfs/Ala/Content/Paks/pakchunk0-Switch_1_TPKG_P.pak",
     "size": 39125062
@@ -417,6 +443,7 @@
    "desc": "Funcionando na versão 1.0.0.3",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010016e025e60000.jpg",
    "check": {
     "file": "010016e025e60000/romfs/Data/resources.assets",
     "size": 519476848
@@ -432,6 +459,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01007cd01fae0000.jpg",
    "check": {
     "file": "01007CD01FAE0000/romfs/Data/StreamingAssets/aa/catalog.json",
     "size": 5370707
@@ -447,6 +475,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100e6401d1d0000.jpg",
    "check": {
     "file": "0100E6401D1D0000/romfs/Data/data.unity3d",
     "size": 976467113
@@ -462,6 +491,7 @@
    "desc": "Funcionando no Update 4.3.2 + DLCs",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100A4E00F670000.jpg",
    "check": {
     "file": "0100A4E00F670000/romfs/data/race_descriptions.json",
     "size": 13189
@@ -477,6 +507,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100f28018ca4000.jpg",
    "check": {
     "file": "0100F28018CA4000/romfs/StreamingAssets/aa/Switch/6a872618f189b35a4039d59de4a885c3.bundle",
     "size": 15608216
@@ -497,6 +528,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010076f0049a2000.jpg",
    "check": {
     "file": "010076F0049A2000/romfs/data00.cpk",
     "size": 1241871280
@@ -512,6 +544,7 @@
    "desc": "Funcionando na versão 1.2 do jogo.",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01007960049a0000.jpg",
    "check": {
     "file": "01007960049A0000/romfs/data005.cpk",
     "size": 220777208
@@ -527,6 +560,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01004a4010fea000.jpg",
    "check": {
     "file": "01004a4010fea000/romfs/Text_000.pkz",
     "size": 2630976
@@ -542,6 +576,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100cf5010fec000.jpg",
    "check": {
     "file": "0100cf5010fec000/romfs/Text_000.pkz",
     "size": 2588928
@@ -557,6 +592,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100b7801693a000.jpg",
    "check": {
     "file": "0100B7801693A000/romfs/Data/resources.assets",
     "size": 133959440
@@ -572,6 +608,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100d1300c1ea000.jpg",
    "check": {
     "file": "0100D1300C1EA000/romfs/Data/StreamingAssets/Localization/en/strings.xml",
     "size": 1126257
@@ -587,6 +624,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01006e1004404000.jpg",
    "check": {
     "file": "01006E1004404000/romfs/Data/resources.assets",
     "size": 14051820
@@ -602,6 +640,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100ad10102b2000.jpg",
    "check": {
     "file": "0100AD10102B2000/romfs/binkmovies/dc_1-medical_int.srt",
     "size": 31478
@@ -617,6 +656,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01002620102c6000.jpg",
    "check": {
     "file": "01002620102C6000/romfs/localizedint.lbf",
     "size": 3039512
@@ -632,6 +672,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100d560102c8000.jpg",
    "check": {
     "file": "0100D560102C8000/romfs/DLC/DLCA/Localization/INT/DCLA_ZEP_Tear_Ship.INT",
     "size": 34822
@@ -647,6 +688,7 @@
    "desc": "Funciona na versão 1.0.5",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100dd1014ab8000.jpg",
    "check": {
     "file": "0100dd1014ab8000/romfs/Data/data.unity3d",
     "size": 578233805
@@ -662,6 +704,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010071900d95a000.jpg",
    "check": {
     "file": "010071900D95A000/romfs/Data/sharedassets0.assets",
     "size": 4576104
@@ -677,6 +720,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01007fc01cf4e000.jpg",
    "check": {
     "file": "01007FC01CF4E000/romfs/data/dial_s.txt",
     "size": 214573
@@ -692,6 +736,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100698009c6e000.jpg",
    "check": {
     "file": "0100698009c6e000/romfs/Data/StreamingAssets/VoiceOver_EN.bank",
     "size": 109845824
@@ -707,6 +752,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100e060102aa000.jpg",
    "check": {
     "file": "0100E060102AA000/romfs/Data/data.unity3d",
     "size": 1394100552
@@ -722,6 +768,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010064800F66A000.jpg",
    "check": {
     "file": "010064800F66A000/romfs/WillowGame/CookedSwitch/Startup_INT.xxx",
     "size": 173670400
@@ -737,6 +784,7 @@
    "desc": "Funcionando na versão 1.0.2",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010096f00ff22000.jpg",
    "check": {
     "file": "010096F00FF22000/romfs/WillowGame/CookedSwitch/Coalesced_INT.bin",
     "size": 10552954
@@ -752,6 +800,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010007400ff24000.jpg",
    "check": {
     "file": "010007400FF24000/romfs/NXTOC.txt",
     "size": 86172
@@ -767,6 +816,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01008f6019512000.jpg",
    "check": {
     "file": "01008f6019512000/romfs/BornOfBread/Content/Paks/pakchunk0-Switch_1_PKG_P.pak",
     "size": 59989172
@@ -782,6 +832,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100c5501b38a000.jpg",
    "check": {
     "file": "0100C5501B38A000/romfs/Data/StreamingAssets/aa/catalog.json",
     "size": 1961864
@@ -797,6 +848,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010011000ea7a000.jpg",
    "check": {
     "file": "010011000ea7a000/romfs/Data/StreamingAssets/Switch/message.unity3d",
     "size": 14750525
@@ -812,6 +864,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100017019c4a000.jpg",
    "check": {
     "file": "0100017019C4A000/romfs/assets/loc/loc_en.txt",
     "size": 3990
@@ -827,6 +880,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100dbe00c554000.jpg",
    "check": {
     "file": "0100DBE00C554000/romfs/Data/resources.assets",
     "size": 4378124
@@ -842,6 +896,7 @@
    "desc": "Requer update 1.0.2",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100e0601dc2a000.jpg",
    "check": {
     "file": "0100E0601DC2A000/romfs/data/resources.assets",
     "size": 350226512
@@ -857,6 +912,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01000b900d8b0000.jpg",
    "check": {
     "file": "01000B900D8B0000/romfs/localization.xml",
     "size": 2252584
@@ -872,6 +928,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01008E300D136000.jpg",
    "check": {
     "file": "01008E300D136000/romfs/Data/resources.assets",
     "size": 14374360
@@ -887,6 +944,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01000d401bd9a000.jpg",
    "check": {
     "file": "01000D401BD9A000/romfs/Capes/Content/Paks/Capes-Switch_MIL_P.pak",
     "size": 116024748
@@ -902,6 +960,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01009bf0072d4000.jpg",
    "check": {
     "file": "01009BF0072D4000/romfs/LocalizedData/USen/MessageData/LayoutMessage.szs",
     "size": 24534
@@ -917,6 +976,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01009720213B0000.jpg",
    "check": {
     "file": "01009720213B0000/romfs/CaptainTsubasa2WF/Content/Paks/CaptainTsubasa2WF_PTBR_COMPLETO_02.pak",
     "size": 12206782
@@ -932,6 +992,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100a2f006fbe000.jpg",
    "check": {
     "file": "0100A2F006FBE000/romfs/Data/sharedassets0.assets",
     "size": 8305320
@@ -947,6 +1008,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100beb01327a000.jpg",
    "check": {
     "file": "0100BEB01327A000/romfs/lang/en-us.lang",
     "size": 129760
@@ -962,6 +1024,7 @@
    "desc": "Funciona na versão 1.34 + DLC Ashes of Elrand",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100c510166f0000.jpg",
    "check": {
     "file": "0100C510166F0000/romfs/Data/StreamingAssets/bansheegz_database.bytes",
     "size": 2219286
@@ -977,6 +1040,7 @@
    "desc": "Testado e lançado nesta versão (BASE)",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010048F0251E6000.jpg",
    "check": {
     "file": "010048F0251E6000/romfs/Data/resources.assets",
     "size": 45807792
@@ -992,6 +1056,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100ac20128ac000.jpg",
    "check": {
     "file": "0100AC20128AC000/romfs/data/launcher/Resources/EN/Image/base.png",
     "size": 1851461
@@ -1008,6 +1073,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01005790110f0000.jpg",
    "check": {
     "file": "01005790110F0000/romfs/Data/resources.assets",
     "size": 181169608
@@ -1023,6 +1089,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100971011224000.jpg",
    "check": {
     "file": "0100971011224000/romfs/Data/sharedassets0.assets",
     "size": 18998720
@@ -1038,6 +1105,7 @@
    "desc": "Funcionando na versão 1.0.2",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010067c00a776000.jpg",
    "check": {
     "file": "010067c00a776000/romfs/Data/sharedassets1.assets",
     "size": 7594908
@@ -1053,6 +1121,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01004bc0166cc000.jpg",
    "check": {
     "file": "01004BC0166CC000/romfs/CCFF7R/Content/Paks/pakchunk8-Switch_TRPKG_1.0_P.pak",
     "size": 159715490
@@ -1068,6 +1137,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01003d90058fc000.jpg",
    "check": {
     "file": "01003d90058fc000/romfs/data/lang/sc/gui.en_US.json",
     "size": 134072
@@ -1083,6 +1153,7 @@
    "desc": "A tradução foi feita com a última versão do jogo  1.0.5. Não usar outro update a não ser o 1.0.5",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010055b01aa08000.jpg",
    "check": {
     "file": "010055B01AA08000/romfs/machina/Content/Paks/machina-Switch_TRPKG_P.pak",
     "size": 109433278
@@ -1098,6 +1169,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100582010ae0000.jpg",
    "check": {
     "file": "0100582010AE0000/romfs/gamecrysis2/localized/english.pak",
     "size": 3086510
@@ -1113,6 +1185,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100cd3010ae2000.jpg",
    "check": {
     "file": "0100CD3010AE2000/romfs/localization/english.pak",
     "size": 375102762
@@ -1128,6 +1201,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100e66010ade000.jpg",
    "check": {
     "file": "0100E66010ADE000/romfs/patch/localized/english2.pak",
     "size": 568964
@@ -1143,6 +1217,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010083a00bf6c000.jpg",
    "check": {
     "file": "010083A00BF6C000/romfs/English/Loc/Armors.loc",
     "size": 3493
@@ -1158,6 +1233,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100f8f00c4f2000.jpg",
    "check": {
     "file": "0100F8F00C4F2000/romfs/Archive/message.nx.enUS.bea",
     "size": 344931
@@ -1173,6 +1249,7 @@
    "desc": "Para a tradução funcionar altere o idioma do jogo para Espanhol pelo DBI.",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100ebe00f22e000.jpg",
    "check": {
     "file": "0100ebe00f22e000/romfs/updata_eu/_sp/message/output/mes_all.mes",
     "size": 2119950
@@ -1188,6 +1265,7 @@
    "desc": "Funcionando no jogo base 1.0.0",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010047401ea8e000.jpg",
    "check": {
     "file": "010047401EA8E000/romfs/MoonMan/Content/Paks/pakchunk0-Switch_MIL_P.pak",
     "size": 43944433
@@ -1203,6 +1281,7 @@
    "desc": "Requer update 1.06",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010023800d64a000.jpg",
    "check": {
     "file": "010023800D64A000/romfs/game.win",
     "size": 93214962
@@ -1218,6 +1297,7 @@
    "desc": "Funcionano na versão 1.0.9",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100a0d022a68000.jpg",
    "check": {
     "file": "0100A0D022A68000/romfs/game.win",
     "size": 2987762
@@ -1233,6 +1313,7 @@
    "desc": "Requer update 1.20",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100a7101b806000.jpg",
    "check": {
     "file": "0100A7101B806000/romfs/APT/Content/Paks/pakchunk0-Switch_MIL_P.pak",
     "size": 347
@@ -1248,6 +1329,7 @@
    "desc": "A tradução foi feita com a última versão do jogo  1.53\nNão usar outro update a não ser o 1.53\nO Jogo foi traduzido no idioma American English",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100309016e7a000.jpg",
    "check": {
     "file": "0100309016e7a000/romfs/APK/Content/Paks/pakchunk0-Switch_1_p.ucas",
     "size": 21146304
@@ -1263,6 +1345,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100ad80208a8000.jpg",
    "check": {
     "file": "0100ad80208a8000/romfs/APK2/Content/Paks/DEMON_SLAYER_2_NX_PKG_P.ucas",
     "size": 6142960
@@ -1278,6 +1361,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100cd601ab4c000.jpg",
    "check": {
     "file": "0100cd601ab4c000/romfs/Data/StreamingAssets/aa/Switch/localization-string-tables-english(en)_assets_all.bundle",
     "size": 4514996
@@ -1293,6 +1377,7 @@
    "desc": "Funcionando na versão 1.0.0 do jogo",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010007500f27c000.jpg",
    "check": {
     "file": "010007500F27C000/romfs/Data/StreamingAssets/Message/English/a0.ab",
     "size": 50140
@@ -1308,6 +1393,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010007500f27c000.jpg",
    "check": {
     "file": "010007500F27C000/romfs/Data/StreamingAssets/Message/English/a0.ab",
     "size": 49900
@@ -1323,6 +1409,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010014e00db56000.jpg",
    "check": {
     "file": "010014e00db56000/romfs/DSDBP.nx64.mvgl",
     "size": 51579963
@@ -1338,6 +1425,7 @@
    "desc": "Funcionando na update 1.3 do jogo",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100fa401961e000.jpg",
    "check": {
     "file": "0100fa401961e000/romfs/Data/StreamingAssets/aa/catalog.json",
     "size": 5200607
@@ -1353,6 +1441,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010027400cdc6000.jpg",
    "check": {
     "file": "010027400CDC6000/romfs/Data/Localization/English.pak",
     "size": 8690995
@@ -1368,6 +1457,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100751007ada000.jpg",
    "check": {
     "file": "0100751007ADA000/romfs/DLC0002/dlcinfo.txt",
     "size": 4
@@ -1383,6 +1473,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01009d901bc56000.jpg",
    "check": {
     "file": "01009D901BC56000/romfs/Data/resources.assets",
     "size": 23835464
@@ -1398,6 +1489,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01009d901bc56000.jpg",
    "check": {
     "file": "01009D901BC56000/romfs/Data/resources.assets",
     "size": 25285720
@@ -1413,6 +1505,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100c1f0051b6000.jpg",
    "check": {
     "file": "0100C1F0051B6000/romfs/MiscData.pak",
     "size": 1056192
@@ -1428,6 +1521,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010029d00e740000.jpg",
    "check": {
     "file": "010029D00E740000/romfs/base/strings/english.lang",
     "size": 589597
@@ -1443,6 +1537,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01005d700e742000.jpg",
    "check": {
     "file": "01005D700E742000/romfs/Doom64.kpf",
     "size": 27970112
@@ -1458,6 +1553,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100416004c00000.jpg",
    "check": {
     "file": "0100416004C00000/romfs/base/gameresources_004.patch",
     "size": 5047356
@@ -1473,6 +1569,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100b0601205e000.jpg",
    "check": {
     "file": "0100B0601205E000/romfs/mod.xml",
     "size": 1185
@@ -1488,6 +1585,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01006c300e9f0000.jpg",
    "check": {
     "file": "01006C300E9F0000/romfs/JackGame/Content/Paks/pakchunk0-Switch_P_TRPKG_v_BETA2.pak",
     "size": 17365147
@@ -1503,6 +1601,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010008900705c000.jpg",
    "check": {
     "file": "010008900705C000/romfs/binary/excel.nxarc",
     "size": 3827654
@@ -1518,6 +1617,7 @@
    "desc": "Funcionando na versão 1.0.1",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100d7c01f254000.jpg",
    "check": {
     "file": "0100D7C01F254000/romfs/Nicola/Content/Paks/Nicola-Switch_9_P.pak",
     "size": 5912709
@@ -1533,6 +1633,7 @@
    "desc": "A tradução foi feita com a última versão do jogo 1.0.1, não use outro update a não ser o 1.0.1.",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01003e601e324000.jpg",
    "check": {
     "file": "01003E601E324000/romfs/Nicola/Content/Paks/Nicola-Switch_9_P.pak",
     "size": 1162069
@@ -1548,6 +1649,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100217014266000.jpg",
    "check": {
     "file": "0100217014266000/romfs/DarwinGame/Content/Paks/pakchunk0-Switch_1_TPKG_EN_P.pak",
     "size": 30907578
@@ -1563,6 +1665,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010049b017774000.jpg",
    "check": {
     "file": "010049b017774000/romfs/DarwinGame/Content/Paks/pakchunk0-Switch_0_PKG_P.pak",
     "size": 2471728
@@ -1578,6 +1681,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100a9d01c446000.jpg",
    "check": {
     "file": "0100a9d01c446000/romfs/DOLL/Content/Paks/PATCH_BR_PKG_P.utoc",
     "size": 17902
@@ -1593,6 +1697,7 @@
    "desc": "Funcionando na versão 1.0.1",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100e2e0152e4000.jpg",
    "check": {
     "file": "0100e2e0152e4000/romfs/Holiday/Content/Paks/pakchunk0-Switch_PT_BR_Dialogue_PKG_P.pak",
     "size": 4044173355
@@ -1608,6 +1713,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100ef601b038000.jpg",
    "check": {
     "file": "0100EF601B038000/romfs/Data/StreamingAssets/Localization/en/Achievements_en.loc",
     "size": 7095
@@ -1623,6 +1729,7 @@
    "desc": "Funcionando na versão 1.3.24",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100f3d01e094000.jpg",
    "check": {
     "file": "0100F3D01E094000/romfs/Data/sharedassets1.assets",
     "size": 5174548
@@ -1638,6 +1745,7 @@
    "desc": "Funcionando na versão 2.3.24",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100d4702160a000.jpg",
    "check": {
     "file": "0100D4702160A000/romfs/Data/sharedassets1.assets",
     "size": 6401732
@@ -1653,6 +1761,7 @@
    "desc": "Funcionando no update 1.0.6",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100B2B00E7AA000.jpg",
    "check": {
     "file": "0100B2B00E7AA000/romfs/ProjectEverett/Content/Paks/ProjectEverett-Switch_p.pak",
     "size": 1067205
@@ -1668,6 +1777,7 @@
    "desc": "Funcionando na versão 1.06.18.12.14",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100b6e00a420000.jpg",
    "check": {
     "file": "0100b6e00a420000/romfs/Content/Fonts/BigFont.xnb",
     "size": 1880912
@@ -1683,6 +1793,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01003a000976e000.jpg",
    "check": {
     "file": "01003A000976E000/romfs/Data/resources.assets",
     "size": 79401296
@@ -1698,6 +1809,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010037400c7da000.jpg",
    "check": {
     "file": "010037400C7DA000/romfs/Content/languages/credits",
     "size": 1541
@@ -1713,6 +1825,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01006c4017f40000.jpg",
    "check": {
     "file": "01006C4017F40000/romfs/Data/StreamingAssests/language",
     "size": 2300063
@@ -1728,6 +1841,7 @@
    "desc": "Tradução atualizada com suporte as DLCs.",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010071b00f63a000.jpg",
    "check": {
     "file": "010071B00F63A000/romfs/game/locale.g",
     "size": 3120588
@@ -1744,6 +1858,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010071b00f63a000.jpg",
    "check": {
     "file": "010071B00F63A000/romfs/game/locale.g",
     "size": 2722879
@@ -1759,6 +1874,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01008d40151be000.jpg",
    "check": {
     "file": "01008D40151BE000/romfs/Data/sharedassets1.assets",
     "size": 69491608
@@ -1774,6 +1890,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01006f900bf8e000.jpg",
    "check": {
     "file": "01006F900BF8E000/romfs/Archive/mess.nx.bea",
     "size": 1952676
@@ -1789,6 +1906,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100ed100b160000.jpg",
    "check": {
     "file": "0100ED100B160000/romfs/evo1.pak",
     "size": 66661614
@@ -1804,6 +1922,7 @@
    "desc": "Funcionando no update 1.2.12",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01009a902207a000.jpg",
    "check": {
     "file": "01009A902207A000/romfs/Data/StreamingAssets/aa/catalog.bin",
     "size": 12151
@@ -1819,6 +1938,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010047501451a000.jpg",
    "check": {
     "file": "010047501451A000/romfs/langEN.ini",
     "size": 29775
@@ -1834,6 +1954,7 @@
    "desc": "Funcionando no update 2.1.2",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100755017ee0000.jpg",
    "check": {
     "file": "0100755017ee0000/romfs/Game/Content/Paks/~mods/pakchunk0-Switch_P.utoc",
     "size": 60178
@@ -1849,6 +1970,7 @@
    "desc": "Funcionando na versão 1.0.5",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01000c001a09a000.jpg",
    "check": {
     "file": "01000c001a09a000/romfs/Data/StreamingAssets/aa/Switch/labeledrulebaseassets_assets_label/data/text/en_us.bundle",
     "size": 2291588
@@ -1864,6 +1986,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100beb015604000.jpg",
    "check": {
     "file": "0100BEB015604000/romfs/text/USen/LYRICS.fmsg",
     "size": 5056
@@ -1879,6 +2002,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01007ef00b094000.jpg",
    "check": {
     "file": "01007ef00b094000/romfs/data/resources.assets",
     "size": 205302420
@@ -1894,6 +2018,7 @@
    "desc": "A tradução foi feita com base na última versão do jogo disponível: 1.0.1",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100606026F12000.jpg",
    "check": {
     "file": "0100606026F12000/romfs/FFRS/Content/Paks/~mods/FFRS-Switch_P.pak",
     "size": 996129
@@ -1909,6 +2034,7 @@
    "desc": "Funcionando na versão 1.5.0",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010038b015560000.jpg",
    "check": {
     "file": "010038B015560000/romfs/resources/release/master/ui/ffto/common/ffto_window_effect.uib",
     "size": 282834
@@ -1924,6 +2050,7 @@
    "desc": "A tradução foi feita com base na última versão do jogo disponível: 1.2.0\n. Não utilize outra atualização, apenas a versão 1.2.0",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010038b015560000.jpg",
    "check": {
     "file": "010038B0155600008/resources/release/master/nxd/ability.en.nxd",
     "size": 89973
@@ -1939,6 +2066,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100a5b00bdc6000.jpg",
    "check": {
     "file": "0100A5B00BDC6000/romfs/ff7/resources/ff7_1.02/ff7_en",
     "size": 6421856
@@ -1954,6 +2082,7 @@
    "desc": "Funciona na versão 1.0.4 do jogo",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01008b900dc0a000.jpg",
    "check": {
     "file": "01008B900DC0A000/romfs/be_loc/be_loc_en.xml",
     "size": 836
@@ -1969,6 +2098,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100eb100ab42000.jpg",
    "check": {
     "file": "0100EB100AB42000/romfs/FFXII_TZA_PATCH.vbf",
     "size": 71076068
@@ -1984,6 +2114,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100eb100ab42000.jpg",
    "check": {
     "file": "0100EB100AB42000/romfs/FFXII_TZA_PATCH.vbf",
     "size": 59269622
@@ -1999,6 +2130,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100a6301214e000.jpg",
    "check": {
     "file": "0100A6301214E000/romfs/Data/StreamingAssets/aa/Switch/fe_assets_message/us/usen/accessories.bytes.bundle",
     "size": 56143
@@ -2014,6 +2146,7 @@
    "desc": "A tradução foi feita com a última versão do jogo 1.2, DLC que precisam ser instaladas para a tradução funcionar: Additional Quests\nAdditional Support Items\nAuxiliary Battle Maps\nNew Attire Officers\nAcademy Uniform Byleth\nSide Story Cindered Shadows",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010055d009f78000.jpg",
    "check": {
     "file": "010055D009F78000/romfs/patch1/commom/common/gwscrdata.bin",
     "size": 950600
@@ -2029,6 +2162,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100ac300919a000.jpg",
    "check": {
     "file": "0100AC300919A000/romfs/data/resources.assets",
     "size": 15605725
@@ -2044,6 +2178,7 @@
    "desc": "Requer update 1.0.3",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01000a0004c50000.jpg",
    "check": {
     "file": "01000A0004C50000/romfs/Data/resources.assets",
     "size": 24460892
@@ -2059,6 +2194,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01005f2014b80000.jpg",
    "check": {
     "file": "01005F2014B80000/romfs/langEN.ini",
     "size": 69505
@@ -2074,6 +2210,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010059e00b93c000.jpg",
    "check": {
     "file": "010059E00B93C000/romfs/Data/StreamingAssets/AssetBundles/languagelist",
     "size": 1537
@@ -2089,6 +2226,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01008a100a028000.jpg",
    "check": {
     "file": "01008A100A028000/romfs/Data/resources.assets",
     "size": 2086920
@@ -2104,6 +2242,7 @@
    "desc": "Funcionando na versão 1.0.3 do jogo",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100f200178f4000.jpg",
    "check": {
     "file": "0100F200178F4000/romfs/Data/sharedassets0.assets",
     "size": 39462724
@@ -2119,6 +2258,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01003c401895e000.jpg",
    "check": {
     "file": "01003C401895E000/romfs/Data/sharedassets0.assets",
     "size": 28859384
@@ -2134,6 +2274,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100eae00d9ec000.jpg",
    "check": {
     "file": "0100EAE00D9EC000/romfs/LANGUAGE.POD",
     "size": 2086920
@@ -2149,6 +2290,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100dc301f3f8000.jpg",
    "check": {
     "file": "0100DC301F3F8000/romfs/Doohickey/Content/PaksDoohickey-Switch_MIL_P.pak",
     "size": 55188287
@@ -2164,6 +2306,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010035e0184e2000.jpg",
    "check": {
     "file": "010035E0184E2000/romfs/Data/resources.assets",
     "size": 34416272
@@ -2179,6 +2322,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100b0500fe4e000.jpg",
    "check": {
     "file": "0100B0500FE4E000/romfs/data/StreamingAssets/Localization/Project.msbp",
     "size": 3134827
@@ -2194,6 +2338,7 @@
    "desc": "Funcionando na versão 1.01.19 do jogo - Idioma do jogo precisa estar configurado para frances, para que a tradução funcione!",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100e0600bbc8002.jpg",
    "check": {
     "file": "0100E0600BBC8002/romfs/data/text/fr/strings.txt",
     "size": 58391
@@ -2209,6 +2354,7 @@
    "desc": "Funcionando na versão 1.2.1",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01008D9019128000.jpg",
    "check": {
     "file": "01008D9019128000/romfs/content/csv/en/missionStrings.csv",
     "size": 109051
@@ -2224,6 +2370,7 @@
    "desc": "A tradução foi feita em cima da versão 1.0.3 do jogo com todas DLCs instaladas. Por JrPassos",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010088801b324000.jpg",
    "check": {
     "file": "010088801B324000/romfs.bin",
     "size": 299548
@@ -2239,6 +2386,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100ece00d13e000.jpg",
    "check": {
     "file": "0100ECE00D13E000/romfs/Data/StreamingAssets/Data/dialogs.tsv",
     "size": 65341
@@ -2254,6 +2402,7 @@
    "desc": "Funciona na versão 1.6.0",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010016b010fde000.jpg",
    "check": {
     "file": "010016B010FDE000/romfs/Data/StreamingAssets/pak/locale_us@variant.us",
     "size": 361460
@@ -2269,6 +2418,7 @@
    "desc": "estado e funcional na versão 1.0.1",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100cf8003e70000.jpg",
    "check": {
     "file": "0100CF8003E70000/romfs/Data/StreamingAssets/Switch/locale/us",
     "size": 604639
@@ -2284,6 +2434,7 @@
    "desc": "Funcionando no update 1.4.3",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100EAB0183F4000.jpg",
    "check": {
     "file": "0100EAB0183F4000/romfs/Data/StreamingAssets/AssetBundle/Switch/Message/message_en",
     "size": 1351880
@@ -2299,6 +2450,7 @@
    "desc": "Requer update 1.1",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010059100d928000.jpg",
    "check": {
     "file": "010059100D928000/romfs/Data/resources.assets",
     "size": 12250680
@@ -2314,6 +2466,7 @@
    "desc": "Requer update 1.0.2",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010091e01444e000.jpg",
    "check": {
     "file": "010091E01444E000/romfs/Data/resources.assets",
     "size": 45998236
@@ -2329,6 +2482,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100a480178c0000.jpg",
    "check": {
     "file": "0100A480178C0000/romfs/Data/sharedassets0.assets",
     "size": 236492
@@ -2344,6 +2498,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010048454c4c1000.jpg",
    "check": {
     "file": "010048454C4C1000/romfs/Data/sharedassets0.assets",
     "size": 355681468
@@ -2359,6 +2514,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100c1101ee5a000.jpg",
    "check": {
     "file": "0100C1101EE5A000/romfs/Oregon/Content/Paks/Oregon-Switch_p.utoc",
     "size": 618
@@ -2374,6 +2530,7 @@
    "desc": "Para a tradução funcionar você tem que passar do portão do PIER, salvar e ai sim aplicar a tradução, se tentar usar a tradução antes disso o jogo vai crashar",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010083a018262000.jpg",
    "check": {
     "file": "010083A018262000/romfs/data/scenes/saveandcontinue.zip",
     "size": 1379462
@@ -2389,6 +2546,7 @@
    "desc": "Funcionando na update 1.0.8 - Colocar o jogo em Francês para que a tradução funcione",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100eba004726000.jpg",
    "check": {
     "file": "0100EBA004726000/romfs/Data/resources.assets",
     "size": 46667836
@@ -2404,6 +2562,7 @@
    "desc": "Funcionando na versão 1.3.1 + DLCs",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010035e01a402000.jpg",
    "check": {
     "file": "010035E01A402000/romfs/Data/StreamingAssets/aa/catalog.bundle",
     "size": 5821284
@@ -2419,6 +2578,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01002b00111a2000.jpg",
    "check": {
     "file": "01002B00111A2000/romfs/data/LinkInfo2.bin",
     "size": 1379462
@@ -2434,6 +2594,7 @@
    "desc": "Funciona na versão 1.1.0",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100849000bda000.jpg",
    "check": {
     "file": "0100849000bda000/romfs/Data/level6",
     "size": 440968
@@ -2449,6 +2610,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100bc60099fe000.jpg",
    "check": {
     "file": "0100BC60099FE000/romfs/Data/dia",
     "size": 1270544
@@ -2464,6 +2626,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01006fa018d40000.jpg",
    "check": {
     "file": "01006FA018D40000/romfs/strash/Content/Paks/pakchunk0-Switch_TPKG_P.pak",
     "size": 40874472
@@ -2479,6 +2642,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010065200d192000.jpg",
    "check": {
     "file": "010065200D192000/romfs/Data/resources.assets",
     "size": 719288
@@ -2494,6 +2658,7 @@
    "desc": "Requer update 1.0.1",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01007090104ec000.jpg",
    "check": {
     "file": "01007090104EC000/romfs/Data/resources.assets",
     "size": 5279064
@@ -2509,6 +2674,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010017a0128c4000.jpg",
    "check": {
     "file": "010017A0128C4000/romfs/data/launch/movie.cpk",
     "size": 137717760
@@ -2524,6 +2690,7 @@
    "desc": "A tradução está com um pequeno bug na parte do tutorial, então até lançarmos uma atualização corrigindo esse bug, basta jogar o jogo até,passar do tutorial e conseguir salvar pela primeira vez.Para deixar o jogo em inglês, basta abrí-lo segurando o botão L. Para voltar para o português, basta fechar o jogo e abrí-lo normalmente.",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100d7000c2c6000.jpg",
    "check": {
     "file": "0100D7000C2C6000/romfs/Data/resources.assets",
     "size": 36974308
@@ -2539,6 +2706,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010021601c496000.jpg",
    "check": {
     "file": "010021601C496000/romfs/localization/Portuguese_xml.pak",
     "size": 4971283
@@ -2554,6 +2722,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100650018fe0000.jpg",
    "check": {
     "file": "0100650018FE0000/romfs/localization/Portuguese_xml.pak",
     "size": 4914283
@@ -2569,6 +2738,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01004d300c5ae000.jpg",
    "check": {
     "file": "01004D300C5AE000/romfs/msg/Kirby15/US_English/AdviceWindow.msbt",
     "size": 4384
@@ -2584,6 +2754,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01007e3006dda000.jpg",
    "check": {
     "file": "01007E3006DDA000/romfs/msg/Eclair/Eclair.msbp",
     "size": 3456
@@ -2599,6 +2770,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100c57019ba2000.jpg",
    "check": {
     "file": "0100c57019ba2000/romfs/KoaProject/Content/Paks/KoaProject-Switch_1_TPKG_P.pak",
     "size": 27477386
@@ -2614,6 +2786,7 @@
    "desc": "Mude o jogo em English, para que a tradução funcione.",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100532015746000.jpg",
    "check": {
     "file": "0100532015746000/romfs/Data/resources.assets",
     "size": 13860576
@@ -2629,6 +2802,7 @@
    "desc": "Dentro do jogo, mude o idioma para Francês.",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100d1301367a000.jpg",
    "check": {
     "file": "0100d1301367a000/romfs/Data/data.unity3d",
     "size": 150998276
@@ -2644,6 +2818,7 @@
    "desc": "Requer update 1.0.2.2",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01000cb01c248000.jpg",
    "check": {
     "file": "01000CB01C248000/romfs/Data/resources.assets",
     "size": 379641600
@@ -2659,6 +2834,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010079c017f5e002.jpg",
    "check": {
     "file": "010079C017F5E002/Romfs/data/patch.000",
     "size": 48235029
@@ -2674,6 +2850,7 @@
    "desc": "Se quiser remover a Dublagem, apague a pasta TRACKS dentro de atmosphere/010079901c898000/romfs/1/\n ou atmosphere/010079901c898000/romfs/2/",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010079901c898000.jpg",
    "check": {
     "file": "010079901c898000/romfs/1/TEXT/EN/ACLALU01.TXT",
     "size": 9
@@ -2689,6 +2866,7 @@
    "desc": "Requer Update 1.1.0",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01003570130e2000.jpg",
    "check": {
     "file": "01003570130E2000/romfs/text/EN_US.psb.m",
     "size": 483048
@@ -2704,6 +2882,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100a8e00caa0000.jpg",
    "check": {
     "file": "0100A8E00CAA0000/romfs/Data/resources.assets",
     "size": 65097796
@@ -2719,6 +2898,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010031a0135ca000.jpg",
    "check": {
     "file": "010031A0135CA000/romfs/Data/StreamingAssets/localisation/english",
     "size": 1012833
@@ -2734,6 +2914,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01005b6008132000.jpg",
    "check": {
     "file": "01005B6008132000/romfs/Data/resources.assets",
     "size": 164316
@@ -2749,6 +2930,7 @@
    "desc": "Funcionando no update 7.2.1.0",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010057D02461E000.jpg",
    "check": {
     "file": "010057D02461E000/romfs/Data/resources.assets",
     "size": 35043376
@@ -2764,6 +2946,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100cf801776c000.jpg",
    "check": {
     "file": "0100cf801776c000/romfs/Richard/Content/Paks/Richard-Switch_1_TPKG_P.pak",
     "size": 68544052
@@ -2779,6 +2962,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010088501aaa8000.jpg",
    "check": {
     "file": "010088501AAA8000/romfs/locale.csv",
     "size": 1471496
@@ -2794,6 +2978,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01005fe01291a000.jpg",
    "check": {
     "file": "01005FE01291A000/romfs/Data/resources.assets",
     "size": 12200592
@@ -2809,6 +2994,7 @@
    "desc": "Funcionando no update 1.0.2",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100018013124000.jpg",
    "check": {
     "file": "0100018013124000/romfs/Data/sharedassets0.assets",
     "size": 39797872
@@ -2824,6 +3010,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010041100ce7e000.jpg",
    "check": {
     "file": "010041100CE7E000/romfs/Data/resources.assets",
     "size": 83917784
@@ -2839,6 +3026,7 @@
    "desc": "É necessário que o console esteja com o idioma de sistema Português para a tradução funcionar.",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010048701995e000.jpg",
    "check": {
     "file": "010048701995E000/romfs/art/fe/portuguese.data",
     "size": 654720
@@ -2854,6 +3042,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100dca0064a6000.jpg",
    "check": {
     "file": "0100DCA0064A6000/romfs/init.patch",
     "size": 21405451
@@ -2870,6 +3059,7 @@
    "desc": "Tradução feita com base no Idioma Francês, force a alteração de idioma pelo DBI ou altere o idioma do console. Funcionando na versão 1.0.3",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100dcd01e9ee001.jpg",
    "check": {
     "file": "0100dcd01e9ee001/romfs/data_P001.cpk",
     "size": 4265128
@@ -2885,6 +3075,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100dcd01e9ee002.jpg",
    "check": {
     "file": "0100dcd01e9ee002/romfs/data2_P001.cpk",
     "size": 162168680
@@ -2900,6 +3091,7 @@
    "desc": "Funcionando na versão 1.0.3 game",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01009f901b458000.jpg",
    "check": {
     "file": "01009F901B458000/romfs/Data/resources.assets",
     "size": 21405451
@@ -2915,6 +3107,7 @@
    "desc": "A tradução foi feita com a última versão do jogo  1.0.1. Não usar outro update a não ser o 1.0.1",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01006080117c2000.jpg",
    "check": {
     "file": "01006080117c2000/romfs/MadeInAbyss-BSFD/Content/Paks/MadeInAbyss-BSFD-Switch_PKG_P.pak",
     "size": 103808097
@@ -2930,6 +3123,7 @@
    "desc": "Necessário selecionar o idioma português e ter todas as DLC instaladas  para que a tradução seja exibida.",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010067300059a000.jpg",
    "check": {
     "file": "010067300059A000/romfs/moria/sdf/nx/data/sdf.sdftoc",
     "size": 2821124
@@ -2946,6 +3140,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010028600ebda000.jpg",
    "check": {
     "file": "010028600EBDA000/romfs/LocalizedData/EuPt/MessageData/LayoutMessage.szs",
     "size": 11760
@@ -2961,6 +3156,7 @@
    "desc": "Funcionando no update 2.5 do jogo com a dlc Wave 6",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100152000022000.jpg",
    "check": {
     "file": "0100152000022000/romfs/UI/EUpt/message.sarc",
     "size": 92820
@@ -2976,6 +3172,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100bde00862a000.jpg",
    "check": {
     "file": "0100BDE00862A000/romfs/msg/i18n_eu_en/msg_kernel.dat",
     "size": 337430
@@ -2991,6 +3188,7 @@
    "desc": "Requer o jogo atualizado na versão 1.0.1",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100b99019412000.jpg",
    "check": {
     "file": "0100B99019412000/romfs/Mals/USes.Product.100.sarc.zs",
     "size": 16696
@@ -3006,6 +3204,7 @@
    "desc": "Requer o jogo atualizado na versão 1.0.1",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100b99019412000.jpg",
    "check": {
     "file": "0100B99019412000/romfs/Mals/USen.Product.100.sarc.zs",
     "size": 17561
@@ -3021,6 +3220,7 @@
    "desc": "Requer o jogo atualizado na versão 1.0.1",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100b99019412000.jpg",
    "check": {
     "file": "0100B99019412000/romfs/Mals/USen.Product.100.sarc.zs",
     "size": 15881
@@ -3036,6 +3236,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01009a700a538000.jpg",
    "check": {
     "file": "01009A700A538000/romfs/data-nx/bootstrap/localization/english.str",
     "size": 354296
@@ -3051,6 +3252,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010074f014628000.jpg",
    "check": {
     "file": "010074F014628000/romfs/Data/StreamingAssets/Localization.csv",
     "size": 117742
@@ -3066,6 +3268,7 @@
    "desc": "A tradução foi feita com a última versão do jogo  4.0.1\nNão usar outro update a não ser o 4.0.1",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010060700ac50000.jpg",
    "check": {
     "file": "010060700ac50000/romfs/FONT/ENG_font.g1n",
     "size": 3056750
@@ -3081,6 +3284,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010030200EC42000.jpg",
    "check": {
     "file": "010030200EC42000/romfs/Data/resources.assets",
     "size": 21025512
@@ -3096,6 +3300,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100b0c0086b0000.jpg",
    "check": {
     "file": "0100B0C0086B0000/romfs/nativeNXx64/arc/gameover.arc",
     "size": 150175
@@ -3111,6 +3316,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010025c00d410000.jpg",
    "check": {
     "file": "010025C00D410000/romfs/nativeNXx64/RZZC/ZX/DATA/elf.bin",
     "size": 42908
@@ -3126,6 +3332,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100d4900e82c000.jpg",
    "check": {
     "file": "0100D4900E82C000/romfs/content.vfx",
     "size": 3546555
@@ -3141,6 +3348,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100f0400e850000.jpg",
    "check": {
     "file": "0100F0400E850000/romfs/content.vfx",
     "size": 5023741
@@ -3156,6 +3364,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010093801237c000.jpg",
    "check": {
     "file": "010093801237C000/romfs/system/localization/us_english.txt",
     "size": 143100
@@ -3171,6 +3380,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010012101468c000.jpg",
    "check": {
     "file": "010012101468C000/romfs/Preload/MPR1/GuiSysMP1.pak",
     "size": 48458711
@@ -3186,6 +3396,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010012101468c000.jpg",
    "check": {
     "file": "010012101468C000/config.ini",
     "size": 60
@@ -3201,6 +3412,7 @@
    "desc": "Necessário estar instalado o update 1.0.6",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100cac01c2e4000.jpg",
    "check": {
     "file": "0100CAC01C2E4000/romfs/assets/strings/locale.strings",
     "size": 301248
@@ -3216,6 +3428,7 @@
    "desc": "Funcionando no update 1.17.0.0",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01006C100EC08000.jpg",
    "check": {
     "file": "01006C100EC08000/romfs/Dungeons/Content/Paks/pakchunk0-Switch-MIL_p.pak",
     "size": 39175500
@@ -3231,6 +3444,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010059c002ac2000.jpg",
    "check": {
     "file": "010059c002ac2000/romfs/boot_english.landb",
     "size": 11949
@@ -3246,6 +3460,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010073e008e6e000.jpg",
    "check": {
     "file": "010073E008E6E000/romfs/Data/resources.assets",
     "size": 26724372
@@ -3261,6 +3476,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100e25008e68000.jpg",
    "check": {
     "file": "0100E25008E68000/romfs/Data/StreamingAssets/Switch/AssetBundles/introduce",
     "size": 96390
@@ -3276,6 +3492,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100158011a08000.jpg",
    "check": {
     "file": "0100158011a08000/romfs/Data/StreamingAssets/Localization.xml",
     "size": 461454
@@ -3291,6 +3508,7 @@
    "desc": "Port da tradução de PC do Fepulo, funcionando na versão 1.4.0",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100918018510000.jpg",
    "check": {
     "file": "0100918018510000/romfs/Data/StreamingAssets/aa/Switch/defaultlocalgroup_assets_all_9a77de8b633a9ea19b9285f37757505e.bundle",
     "size": 72424272
@@ -3306,6 +3524,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010013700da4a000.jpg",
    "check": {
     "file": "010013700DA4A000/romfs/data/dialog.tlk",
     "size": 13317999
@@ -3321,6 +3540,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100f4300bf2c000.jpg",
    "check": {
     "file": "0100f4300bf2c000/romfs/common/Text/master/TextResource_en.drp",
     "size": 226720
@@ -3336,6 +3556,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100ea80032ea000.jpg",
    "check": {
     "file": "0100EA80032EA000/romfs/Message/CommonMsg_EUpt.szs",
     "size": 47588
@@ -3351,6 +3572,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100be7013e06000.jpg",
    "check": {
     "file": "0100BE7013E06000/romfs/data/preload_zstd.vfs",
     "size": 108760868
@@ -3366,6 +3588,7 @@
    "desc": "Mudar o jogo para HK para que a tradução funcione. Funcionando no update 1.0.3 e 1.0.2",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100B8E016F76000.jpg",
    "check": {
     "file": "0100B8E016F76000/romfs/data009.cpk",
     "size": 678749144
@@ -3381,6 +3604,7 @@
    "desc": "Funcionando na versão 1.0.2",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01003a10208fa000.jpg",
    "check": {
     "file": "01003a10208fa000/romfs/Data/StreamingAssets/aa/Switch/common_assets_all_411d8b8963633da42bd2e76363168ecc.bundle",
     "size": 35151767
@@ -3396,6 +3620,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100cab006f54000.jpg",
    "check": {
     "file": "0100CAB006F54000/romfs/Content.zip",
     "size": 567621756
@@ -3411,6 +3636,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010057d006492000.jpg",
    "check": {
     "file": "010057D006492000/romfs/Kingship/Content/Paks/Kingship-Switch_2_P.pak",
     "size": 9513030
@@ -3426,6 +3652,7 @@
    "desc": "Funcionando na updater 1.0.2",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100a3501946e000.jpg",
    "check": {
     "file": "0100A3501946E000/romfs/Majesty/Content/Paks/Majesty-Switch_1_02_TPKG_P.pak",
     "size": 78686642
@@ -3441,6 +3668,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100276009872000.jpg",
    "check": {
     "file": "0100276009872000/romfs/data/es/es7e.dat",
     "size": 8666536
@@ -3456,6 +3684,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010014e017b14000.jpg",
    "check": {
     "file": "010014E017B14000/romfs/full.js",
     "size": 1137
@@ -3471,6 +3700,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100416008a12000.jpg",
    "check": {
     "file": "0100416008A12000/romfs/IMAGE/MOVIE/LINKS00.SUB.txt",
     "size": 5698
@@ -3486,6 +3716,7 @@
    "desc": "Funcionando na versão 1.0",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01006CF00CFA4000.jpg",
    "check": {
     "file": "01006CF00CFA4000/romfs/Operencia/Content/Paks/pakchunk0-Switch_P.pak",
     "size": 1002014
@@ -3501,6 +3732,7 @@
    "desc": "Funcionando na versão 2.3.2",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01009b601676c000.jpg",
    "check": {
     "file": "01009b601676c000/romfs/Data/sharedassets2.assets",
     "size": 128215136
@@ -3516,6 +3748,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01009b900401e000.jpg",
    "check": {
     "file": "01009B900401E000/romfs/Data/resources.assets",
     "size": 30384916
@@ -3531,6 +3764,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01006fd0080b2000.jpg",
    "check": {
     "file": "01006FD0080B2000/romfs/Data/sharedassets0.assets",
     "size": 18352356
@@ -3546,6 +3780,7 @@
    "desc": "Requer update 2.0.0 do jogo",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100c6a00e94a000.jpg",
    "check": {
     "file": "0100C6A00E94A000/romfs/Data/sharedassets0.assets",
     "size": 40803528
@@ -3561,6 +3796,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100a3900c3e2000.jpg",
    "check": {
     "file": "0100A3900C3E2000/romfs/font/FOT-PopJoyStd-B.bffnt.zst",
     "size": 563626
@@ -3576,6 +3812,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100ecd018ebe000.jpg",
    "check": {
     "file": "0100ecd018ebe000/romfs/font/MARIO-OutlineL.bffnt.zst",
     "size": 213533
@@ -3591,6 +3828,7 @@
    "desc": "Funcionando no update 1.0.6 do jogo, verifique sempre a versão do jogo para evitar incompatibilidade com os mods!",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01006dc020db8000.jpg",
    "check": {
     "file": "01006dc020db8000/romfs/Data/sharedassets0.assets",
     "size": 933404
@@ -3606,6 +3844,7 @@
    "desc": "A tradução foi feita com a última versão do jogo 1.0.2 de Switch\nNão use outro update a não ser o 1.0.2",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010062b01525c000.jpg",
    "check": {
     "file": "010062b01525c000/romfs/data_e.cpk",
     "size": 164234144
@@ -3621,6 +3860,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01005ca01580e000.jpg",
    "check": {
     "file": "01005CA01580E000/romfs/PATCH1.CPK",
     "size": 188458544
@@ -3636,6 +3876,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100cb000a142000.jpg",
    "check": {
     "file": "0100CB000A142000/romfs/Data/StreamingAssets/menu/text/gallery_text_u.bin",
     "size": 77848
@@ -3651,6 +3892,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100cb000a142000.jpg",
    "check": {
     "file": "0100CB000A142000/romfs/Data/StreamingAssets/menu/text/common_text_u.bin",
     "size": 830
@@ -3666,6 +3908,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100f4c009322000.jpg",
    "check": {
     "file": "0100F4C009322000/romfs/EUEng/system/message.szs",
     "size": 593524
@@ -3681,6 +3924,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100d6200e130000.jpg",
    "check": {
     "file": "0100D6200E130000/romfs/Data/StreamingAssets/Data/Localized.zip",
     "size": 19516346
@@ -3696,6 +3940,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/05000fd261232000.jpg",
    "check": {
     "file": "05000FD261232000/romfs/game.win",
     "size": 248849135
@@ -3711,6 +3956,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010003c0099ee000.jpg",
    "check": {
     "file": "010003C0099EE000/romfs/PlanetAlpha/Content/Paks/PlanetAlpha-Switch_1_P.pak",
     "size": 1370395
@@ -3726,6 +3972,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100000011d90000.jpg",
    "check": {
     "file": "0100000011d90000/romfs/Data/StreamingAssets/AssetAssistant/Dpr/movie/dia/logo/logo_dia_en",
     "size": 940325
@@ -3741,6 +3988,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01001f5010dfa000.jpg",
    "check": {
     "file": "01001F5010DFA000/romfs/bin/archive/appli/battle_menu_eng.gfpak",
     "size": 612344
@@ -3756,6 +4004,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100187003a36000.jpg",
    "check": {
     "file": "0100187003A36000/romfs/bin/app/archive/waza_oboe.gfpak",
     "size": 114067
@@ -3771,6 +4020,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010003f003a34000.jpg",
    "check": {
     "file": "010003F003A34000/romfs/bin/app/archive/waza_oboe.gfpak",
     "size": 114067
@@ -3786,6 +4036,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01003d200baa2000.jpg",
    "check": {
     "file": "01003D200BAA2000/romfs/Data/StreamingAssets/native_data/pokemon_graphics_database.bin",
     "size": 375584
@@ -3801,6 +4052,7 @@
    "desc": "Funcionando no update 3.0.1 + DLCs",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100a3d008c5c000.jpg",
    "check": {
     "file": "0100A3D008C5C000/romfs/message/dat/English/common/another_name.dat",
     "size": 5556
@@ -3816,6 +4068,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01008db008c2c000.jpg",
    "check": {
     "file": "01008db008c2c000/romfs/bin/appli/bag/bin/bag_poke_skill_00_eng.arc",
     "size": 123288
@@ -3831,6 +4084,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010018e011d92000.jpg",
    "check": {
     "file": "010018e011d92000/romfs/Data/StreamingAssets/AssetAssistant/Dpr/movie/dia/logo/logo_dia_en",
     "size": 940325
@@ -3846,6 +4100,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100abf008968000.jpg",
    "check": {
     "file": "0100abf008968000/romfs/bin/appli/bag/bin/bag_poke_skill_00_eng.arc",
     "size": 123288
@@ -3861,6 +4116,7 @@
    "desc": "Funcionando no update 3.0.1 + DLCs",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01008f6008c5e000.jpg",
    "check": {
     "file": "01008F6008C5E000/romfs/message/dat/English/common/another_name.dat",
     "size": 5556
@@ -3876,6 +4132,7 @@
    "desc": "A tradução foi feita com base na última versão do jogo disponível: 2.0.1. Não utilize outra atualização, apenas a versão 2.0.1.",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100f43008c44000.jpg",
    "check": {
     "file": "0100f43008c44000/golpes_ingles",
     "size": 16
@@ -3891,6 +4148,7 @@
    "desc": "A tradução foi feita com base na última versão do jogo disponível: 2.0.1. Não utilize outra atualização, apenas a versão 2.0.1.",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100f43008c44000.jpg",
    "check": {
     "file": "0100f43008c44000/romfs/golpes_ptbr",
     "size": 16
@@ -3906,6 +4164,7 @@
    "desc": "Necessário estar na versão 1.0.1 do jogo.",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100f43008c44000.jpg",
    "check": {
     "file": "0100f43008c44000/romfs/ui/data/title_menu/view_title_menu_00.truiv",
     "size": 440
@@ -3921,6 +4180,7 @@
    "desc": "Funcionando na versão 1.0.0",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100554023408000.jpg",
    "check": {
     "file": "0100554023408000/romfs/romfs.bin",
     "size": 16777824
@@ -3936,6 +4196,7 @@
    "desc": "Funcionando na versão 1.0",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010034d02340e000.jpg",
    "check": {
     "file": "010034D02340E000/romfs/romfs.bin",
     "size": 16777824
@@ -3951,6 +4212,7 @@
    "desc": "Tradução só funciona na versão: 1.1.4 / Colocar o jogo no idioma espanhol para que a tradução funcione!",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100e5000ddd2000.jpg",
    "check": {
     "file": "0100E5000DDD2000/romfs/loc/locdat_spanish.clt",
     "size": 52970
@@ -3966,6 +4228,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01005fc010eb2000.jpg",
    "check": {
     "file": "01005FC010EB2000/romfs/Data/resources.assets",
     "size": 2110992
@@ -3981,6 +4244,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01000a801d4c2000.jpg",
    "check": {
     "file": "01000A801D4C2000/romfs/Potionomics/Content/Paks/Potionomics-Switch_MIL_P.pak",
     "size": 116121795
@@ -3996,6 +4260,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010083701a1e4000.jpg",
    "check": {
     "file": "010083701A1E4000/romfs/Data/resources.assets",
     "size": 3068328
@@ -4011,6 +4276,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01001110232da000.jpg",
    "check": {
     "file": "01001110232DA000/romfs/Data/StreamingAssets/NX/data/text/english/quests",
     "size": 256532
@@ -4026,6 +4292,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01002d601adba000.jpg",
    "check": {
     "file": "01002D601ADBA000/romfs/Data/StreamingAssets/AssetBundles/event_msg.en",
     "size": 42804
@@ -4041,6 +4308,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01004800197f0000.jpg",
    "check": {
     "file": "01004800197f0000/romfs/RC/Content/Paks/pakchunk0-Switch_1_P.pak",
     "size": 387
@@ -4056,6 +4324,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010029f01e7e6000.jpg",
    "check": {
     "file": "010029F01E7E6000/romfs/Data/sharedassets1.assets",
     "size": 62288280
@@ -4071,6 +4340,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010097000bc10000.jpg",
    "check": {
     "file": "010097000bc10000/romfs/nativeNXx64/arc/sound/se/voice/voice_1.arc",
     "size": 2256472
@@ -4086,6 +4356,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010018100cd46000.jpg",
    "check": {
     "file": "010018100CD46000/romfs/nativeNXx64/movie/re5logo.mem.mp4",
     "size": 288183413
@@ -4101,6 +4372,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010018100cd46000.jpg",
    "check": {
     "file": "010018100CD46000/romfs/nativeNXx64/ImgNX/Archive/ShopResource.arc",
     "size": 2464323
@@ -4116,6 +4388,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010050f00bc1a000.jpg",
    "check": {
     "file": "010050F00BC1A000/romfs/nativeNXx64/sound/bgm/wav/sg51/sg51.opus",
     "size": 192736
@@ -4131,6 +4404,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010050f00bc1a000.jpg",
    "check": {
     "file": "010050F00BC1A000/romfs/nativeNXx64/arc/id/e_rom/common.arc",
     "size": 1868234
@@ -4146,6 +4420,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01008ff00b8fa000.jpg",
    "check": {
     "file": "01008FF00B8FA000/romfs/Data/resources.assets",
     "size": 16348788
@@ -4161,6 +4436,7 @@
    "desc": "Requer update 1.0.10",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010050f01df9c000.jpg",
    "check": {
     "file": "010050F01DF9C000/romfs/Data/sharedassets1.assets",
     "size": 7470564
@@ -4176,6 +4452,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01000B20117B8000.jpg",
    "check": {
     "file": "01000B20117B8000/romfs/briefing/info/info083_1_en.nx.dds",
     "size": 133456
@@ -4191,6 +4468,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100c5601815e000.jpg",
    "check": {
     "file": "0100C5601815E000/romfs/switch.kpf",
     "size": 758124
@@ -4206,6 +4484,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100d2700de7c000.jpg",
    "check": {
     "file": "0100D2700DE7C000/romfs/LOC_EN.txt",
     "size": 179165
@@ -4221,6 +4500,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01004e700dfe6000.jpg",
    "check": {
     "file": "01004e700dfe6000/romfs/Data/sharedassets0.assets",
     "size": 34813404
@@ -4236,6 +4516,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010045301b86c000.jpg",
    "check": {
     "file": "010045301b86c000/romfs/Game/Content/Pak/pakchunk0-Switch_9_P.pak",
     "size": 1005203
@@ -4251,6 +4532,7 @@
    "desc": "A tradução foi feita com a última versão do jogo 1.0.1, não use outro update a não ser o 1.0.1.",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100017019c4a000.jpg",
    "check": {
     "file": "0100017019C4A000/romfs/assets/loc/loc_en.txt",
     "size": 3990
@@ -4266,6 +4548,7 @@
    "desc": "Funcionando no update 1.0.1",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100b5d0238b4000.jpg",
    "check": {
     "file": "0100b5d0238b4000/romfs/Data/resources.assets",
     "size": 136594736
@@ -4281,6 +4564,7 @@
    "desc": "Esse jogo tem 2 IDs um [EUROPEU] outro [USA] a tradução foi feita na versão EUROPEIA 010081C0191D8000\nO jogo precisa estar no idioma francês para tradução funcionar.",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010081c0191d8000.jpg",
    "check": {
     "file": "010081C0191D8000/Data/StreamingAssets/aa/Switch/3b47422534b5bc501599ee43a56d30c7.bundle",
     "size": 4265
@@ -4296,6 +4580,7 @@
    "desc": "Funcionando na versão 1.0.1",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010051d00e3a4000.jpg",
    "check": {
     "file": "010051D00E3A4000/romfs/text/rf3TxtCropName.eng",
     "size": 429
@@ -4311,6 +4596,7 @@
    "desc": "Funcionando no update 1.0.2",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01002F7013224000.jpg",
    "check": {
     "file": "01002F7013224000/romfs/Data/StreamingAssets/aa/Switch/e5a7b3a52fcb2b3e585bf6f3e9e93ff2.bundle",
     "size": 23523339
@@ -4326,6 +4612,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100af00185f2000.jpg",
    "check": {
     "file": "0100af00185f2000/romfs/Data/sharedassets0.assets",
     "size": 90874940
@@ -4341,6 +4628,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100a0501a562000.jpg",
    "check": {
     "file": "0100A0501A562000/romfs/Data/level",
     "size": 6534572
@@ -4356,6 +4644,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010008e01e32a000.jpg",
    "check": {
     "file": "010008E01E32A000/romfs/patches/xpatch_03.db0",
     "size": 392923
@@ -4371,6 +4660,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010027b01e32c000.jpg",
    "check": {
     "file": "010027B01E32C000/romfs/patches/xpatch_03.db0",
     "size": 396319
@@ -4386,6 +4676,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01004a001e32e000.jpg",
    "check": {
     "file": "01004A001E32E000/romfs/patches/xpatch_03.db0",
     "size": 374302
@@ -4401,6 +4692,7 @@
    "desc": "Funcionando no update 1.0.1",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010074402766A000.jpg",
    "check": {
     "file": "010074402766A000/romfs/locale/en_UK/global.res",
     "size": 3425209
@@ -4416,6 +4708,7 @@
    "desc": "Funcionando na versão 1.0.1",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100F2301BD98000.jpg",
    "check": {
     "file": "0100F2301BD98000/exefs/main",
     "size": 37030633
@@ -4431,6 +4724,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100DE600BEEE000.jpg",
    "check": {
     "file": "0100DE600BEEE000/romfs/sr3/packfiles/nx64/cache/patch_uncompressed.vpp_nx64",
     "size": 60971032
@@ -4446,6 +4740,7 @@
    "desc": "Funcionando no update 1.0.9",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100b1400e8fe000.jpg",
    "check": {
     "file": "0100B1400E8FE000/romfs/dataSwitch/Text.arc",
     "size": 1013987
@@ -4461,6 +4756,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100394011c30000.jpg",
    "check": {
     "file": "0100394011C30000/romfs/final/localization/english.bof",
     "size": 207758
@@ -4476,6 +4772,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100eea018bac000.jpg",
    "check": {
     "file": "0100eea018bac000/romfs/Data/StreamingAssets/ENG_MainMenu.json",
     "size": 2245
@@ -4491,6 +4788,7 @@
    "desc": "Funcionando na versão 2.7.0",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100b2d023548000.jpg",
    "check": {
     "file": "0100B2D023548000/romfs/Data/resources.assets",
     "size": 2939320
@@ -4506,6 +4804,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010036c01e244000.jpg",
    "check": {
     "file": "010036C01E244000/romfs/Selfloss/Content/Paks/Selfloss-Switch_MIL_P.pak",
     "size": 123663502
@@ -4521,6 +4820,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010072601db8c000.jpg",
    "check": {
     "file": "010072601DB8C000/romfs/Data/sharedassets1.assets",
     "size": 93980412
@@ -4536,6 +4836,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01006a200936c000.jpg",
    "check": {
     "file": "01006A200936C000/romfs/credits.pak",
     "size": 326112
@@ -4551,6 +4852,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01003b0012dc2000.jpg",
    "check": {
     "file": "01003b0012dc2000/romfs/Data/StreamingAssets/Switch/ui_tex_en",
     "size": 49314361
@@ -4566,6 +4868,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010063b012dc6000.jpg",
    "check": {
     "file": "010063B012DC6000/romfs/Manifest_NonUFSFiles_Switch.txt",
     "size": 21632
@@ -4581,6 +4884,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100c2f00a568000.jpg",
    "check": {
     "file": "0100C2F00A568000/romfs/Data/resources.assets",
     "size": 14823504
@@ -4596,6 +4900,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010076901806c000.jpg",
    "check": {
     "file": "010076901806C000/romfs/Data/StreamingAssests/aa/Switch/3a08b2ed98751b6d815acb0adc2bb08d.bundle",
     "size": 101964
@@ -4611,6 +4916,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100307018934000.jpg",
    "check": {
     "file": "0100307018934000/romfs/Data/resources.assets",
     "size": 80809840
@@ -4626,6 +4932,7 @@
    "desc": "Funcionando no update 1.0.3.o jogo precisa esta no idioma espanhol para a tradução funcionar.",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010052001a096000.jpg",
    "check": {
     "file": "010052001A096000/NR/Content/Paks/Switch-PTBR-MIL.pak",
     "size": 262665
@@ -4641,6 +4948,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100d7001453a000.jpg",
    "check": {
     "file": "0100D7001453A000/romfs/Data/sharedassets1.assets",
     "size": 10795776
@@ -4656,6 +4964,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01000a10041ea000.jpg",
    "check": {
     "file": "01000A10041EA000/romfs/Data/Interface/Translate_ENGLISH.txt",
     "size": 94168
@@ -4671,6 +4980,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100704000b3a000.jpg",
    "check": {
     "file": "0100704000B3A000/romfs/Data/StreamingAssets/Localisation/global.tsv",
     "size": 111790
@@ -4686,6 +4996,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100a0a01d520000.jpg",
    "check": {
     "file": "0100A0A01D520000/romfs/Data/StreamingAssets/aa/catalog.json",
     "size": 4502826
@@ -4701,6 +5012,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010040e0116b8000.jpg",
    "check": {
     "file": "010040E0116B8000/romfs/ultimateptbr.zip",
     "size": 596926
@@ -4716,6 +5028,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01001270012b6000.jpg",
    "check": {
     "file": "01001270012B6000/romfs/disk/wars_patch.cpk",
     "size": 90699408
@@ -4737,6 +5050,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01009aa000faa000.jpg",
    "check": {
     "file": "01009AA000FAA000/romfs/Data.rsdk",
     "size": 208476194
@@ -4752,6 +5066,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01009FB016286000.jpg",
    "check": {
     "file": "01009FB016286000/romfs/raw/movie/cd_ed_bad.usm",
     "size": 65403008
@@ -4767,6 +5082,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01005ea01c0fc000.jpg",
    "check": {
     "file": "01005ea01c0fc000/romfs/raw/movie/ev0010.usm",
     "size": 26178656
@@ -4782,6 +5098,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010095300b6a4800.jpg",
    "check": {
     "file": "010095300b6a4800/romfs/data_localized_en.oaf",
     "size": 1415284
@@ -4799,6 +5116,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100aa20190d4000.jpg",
    "check": {
     "file": "0100AA20190D4000/romfs/Data/StreamingAssets/aa/Switch/localization-string-tables-english(en)_assets_all.bundle",
     "size": 248220
@@ -4814,6 +5132,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010089b01ab44000.jpg",
    "check": {
     "file": "010089B01AB44000/romfs/Data/StreamingAssets/data/json/textList_en.json",
     "size": 11341121
@@ -4829,6 +5148,7 @@
    "desc": "Funciona no update 1.1.0",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010065301a2e0000.jpg",
    "check": {
     "file": "010065301a2e0000/romfs/Data/StreamingAssets/message_en",
     "size": 597668
@@ -4859,6 +5179,7 @@
    "desc": "Funcionando na versão 1.02.2",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100FC4023392000.jpg",
    "check": {
     "file": "0100FC4023392000/romfs/Data/resources.assets",
     "size": 1143298068
@@ -4874,6 +5195,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010049301c462000.jpg",
    "check": {
     "file": "010049301C462000/romfs/Data/StreamingAssets/languages/en/game.csv",
     "size": 1088658
@@ -4889,6 +5211,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01009320084a4000.jpg",
    "check": {
     "file": "01009320084A4000/romfs/Language/credits.en",
     "size": 2812
@@ -4904,6 +5227,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100ca9002322000.jpg",
    "check": {
     "file": "0100CA9002322000/romfs/data01.impak",
     "size": 4811224
@@ -4919,6 +5243,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010016100a186000.jpg",
    "check": {
     "file": "010016100A186000/romfs/Bundle/data01.impak",
     "size": 4224824
@@ -4934,6 +5259,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100ad7003ff4000.jpg",
    "check": {
     "file": "0100AD7003FF4000/romfs/data/level2",
     "size": 587572
@@ -4949,6 +5275,7 @@
    "desc": "A tradução foi feita com a última versão do jogo  1.0.2",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010076801929a000.jpg",
    "check": {
     "file": "010076801929a000/romfs/resource/message/vallay_message_all_GB.lzs",
     "size": 2030407
@@ -4964,6 +5291,7 @@
    "desc": "Funcionando no update 1.0.5",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100ed400eec2000.jpg",
    "check": {
     "file": "0100ED400EEC2000/romfs/resource/message/ichigo_message_all_ES.lzs",
     "size": 1432896
@@ -4979,6 +5307,7 @@
    "desc": "Testado e funcional na versão 1.0.5",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100ed400eec2000.jpg",
    "check": {
     "file": "0100ED400EEC2000/romfs/resource/message/ichigo_message_all_ES.lzs",
     "size": 2062886
@@ -4994,6 +5323,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100dae01e4c8000.jpg",
    "check": {
     "file": "0100DAE01E4C8000/romfs/Data/StreamingAssets/aa/Switch/5d0996be673cc7dd81c73ca5f63ec56d.bundle",
     "size": 34866
@@ -5009,6 +5339,7 @@
    "desc": "Necessário instalar o update 1.1.0 do jogo para que a tradução funcione",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010082e012a8500b.jpg",
    "check": {
     "file": "010082E012A8500B/romfs/aoc_11",
     "size": 349281
@@ -5040,6 +5371,7 @@
    "desc": "Funcionando na versão 1.0.2 do jogo",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01004bd017080000.jpg",
    "check": {
     "file": "01004bd017080000/romfs/Data/StreamingAssets/aa/Switch/03cf0288ba3ecaca0776d7fadf1f0bb6.bundle",
     "size": 570960
@@ -5055,6 +5387,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01008260145f2000.jpg",
    "check": {
     "file": "01008260145F2000/romfs/Data/StreamingAssets/SCBLocalization - Main.csv",
     "size": 113938
@@ -5070,6 +5403,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010049900f546000.jpg",
    "check": {
     "file": "010049900F546003/romfs/EuSpanish/LayoutData/Font.arc",
     "size": 218180
@@ -5086,6 +5420,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01009b90006dc000.jpg",
    "check": {
     "file": "01009B90006DC000/romfs/Data.rsdk",
     "size": 208476194
@@ -5101,6 +5436,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100000000010000.jpg",
    "check": {
     "file": "0100000000010000/romfs/LocalizedData/USen/LayoutData/FontData.szs",
     "size": 579765
@@ -5116,6 +5452,7 @@
    "desc": "Funcinando na versão 1.1.0, atualizado por Jeff",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010036b0034e4000.jpg",
    "check": {
     "file": "010036B0034E4000/romfs/Archive/mess.nxonnx32.bea",
     "size": 2944723
@@ -5131,6 +5468,7 @@
    "desc": "Versão da Traduções PKG final disponibilizada publicamente. Funcionando no jogo base ( 1.0.0 )",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100bc0018138000.jpg",
    "check": {
     "file": "0100bc0018138000/romfs/Data/StreamingAssets/data_tbl/lang/message_eng_us.tbl",
     "size": 423230
@@ -5146,6 +5484,7 @@
    "desc": "Versão da TRI-FORCE HEROES. Versão ÔMEGA, 100% historia traduzida e revisada, faltando apenas revisar o pós game",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100bc0018138000.jpg",
    "check": {
     "file": "0100BC0018138000/romfs/Data/StreamingAssets/data_tbl/lang/message_eng_us.tbl",
     "size": 425972
@@ -5161,6 +5500,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010049900f546000.jpg",
    "check": {
     "file": "010049900F546002/romfs/MarioSunshine/Super_Mario_Sunshine_Stardust-trimmed.gcm",
     "size": 410484864
@@ -5177,6 +5517,7 @@
    "desc": "Necessário o Super Mario 3D All Stars na versão 1.1.1",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010049900f546002.jpg",
    "check": {
     "file": "010049900F546002/romfs/MarioSunshine/Super_Mario_Sunshine_Stardust-trimmed.gcm",
     "size": 426475520
@@ -5192,6 +5533,7 @@
    "desc": "Necessário Pacote CNX 19.0.1-3 ou superior e estar instalado o update 13.0.3.",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01006a800016e000.jpg",
    "check": {
     "file": "01006A800016E000/romfs/skyline/plugins/libarcropolis.nro",
     "size": 2330624
@@ -5207,6 +5549,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010009d018a06000.jpg",
    "check": {
     "file": "010009D018A06000/romfs/SEVEN_Product/Content/Pak/pakchunk0-Switch_MIL_P.pak",
     "size": 51049426
@@ -5222,6 +5565,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100e4701355c000.jpg",
    "check": {
     "file": "0100E4701355C000/romfs/Texts/gametexts_esp.txt",
     "size": 47129
@@ -5237,6 +5581,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100421003fd4000.jpg",
    "check": {
     "file": "0100421003FD4000/romfs/texts/en.xml",
     "size": 352952
@@ -5252,6 +5597,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010028c003fd6000.jpg",
    "check": {
     "file": "010028C003FD6000/romfs/texts/en.xml",
     "size": 249825
@@ -5267,6 +5613,7 @@
    "desc": "Funcionando na versão 0.1.1a1",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010022e0247b2000.jpg",
    "check": {
     "file": "010022E0247B2000/romfs/Data/sharedassets1.assets",
     "size": 42832992
@@ -5282,6 +5629,7 @@
    "desc": "A tradução foi feita com a última versão do jogo  1.0.6\nNão usar outro update a não ser o 1.0.6\nO Jogo precisa estar em ESPANHOL para funcionar a tradução, altere no switch a região.",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100e12013c1a000.jpg",
    "check": {
     "file": "0100e12013c1a000/romfs/Data/localize/LocalizeText_es-es.dat",
     "size": 975251
@@ -5297,6 +5645,7 @@
    "desc": "Funciona na versão 1.0.2 do jogo, Tradução para a versão Européia de ID: 0100C2801F22C000",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100c2801f22c000.jpg",
    "check": {
     "file": "0100C2801F22C000/romfs/Data/StreamingAssets/GAMEDATA/BASE/CHUNK0/GENERAL/LOCALIZE/POR/TLFILE.TLDAT",
     "size": 20425209
@@ -5312,6 +5661,7 @@
    "desc": "Funciona na versão 1.0.2 do jogo, Tradução para a versão ASIATICA de ID: 0100E0D01F224000",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100e0d01f224000.jpg",
    "check": {
     "file": "0100E0D01F224000/romfs/Data/StreamingAssets/GAMEDATA/BASE/CHUNK0/GENERAL/LOCALIZE/POR/FILEHEADER.TOFHDA",
     "size": 21632
@@ -5327,6 +5677,7 @@
    "desc": "Funcionando nas versões 1.0.2, 1.0.1 ou 1.0.0",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100f1101bb9e000.jpg",
    "check": {
     "file": "0100F1101BB9E000/romfs/Data/StreamingAssets/aa/Switch/4b1d649d7278a47476b1652c3a001ed3.bundle",
     "size": 552829
@@ -5342,6 +5693,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100bad017cb8000.jpg",
    "check": {
     "file": "0100BAD017CB8000/romfs/Data/StreamingAssets/localizedText_English.json",
     "size": 8410
@@ -5357,6 +5709,7 @@
    "desc": "Funcionando na versão 1.0.8",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010076e0150cc000.jpg",
    "check": {
     "file": "010076e0150cc000/romfs/Data/StreamingAssets/localisation_en",
     "size": 1377479
@@ -5372,6 +5725,7 @@
    "desc": "Tradução só funciona na versão 1.5 do jogo!!!",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010045d01d17e000.jpg",
    "check": {
     "file": "010045D01D17E000/romfs/Data/StreamingAssets/aa/Switch/2297d0a5e80b847250f3c2c9f14cd683.bundle",
     "size": 886708
@@ -5387,6 +5741,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01008ba01a3be000.jpg",
    "check": {
     "file": "01008BA01A3BE000/romfs/Data/StreamingAssets/aa/Switch/d60408f7a76186242b237aedadb963f6.bundle",
     "size": 14844612
@@ -5402,6 +5757,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010013401abdc000.jpg",
    "check": {
     "file": "010013401ABDC000/romfs/lang_en.ini",
     "size": 1946774
@@ -5417,6 +5773,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100d6501d73c000.jpg",
    "check": {
     "file": "0100D6501D73C000/romfs/Data/StreamingAssets/Cutscenes.bank",
     "size": 58312896
@@ -5432,6 +5789,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010032b015d66000.jpg",
    "check": {
     "file": "010032B015D66000/romfs/DFC/Content/Paks/DFC-Switch_1_TRPKG_P.pak",
     "size": 30663215
@@ -5447,6 +5805,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01001b700ba7c000.jpg",
    "check": {
     "file": "01001B700BA7C000/romfs/Data/StreamingAssets/Switch/bundle142",
     "size": 1223365
@@ -5462,6 +5821,7 @@
    "desc": "Requer o update 1.0.3 do jogo instalado.",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010030700cbbc000.jpg",
    "check": {
     "file": "010030700CBBC000/romfs/game.win",
     "size": 32636820
@@ -5477,6 +5837,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010088401495e000.jpg",
    "check": {
     "file": "010088401495E000/romfs/Data/resources.assets",
     "size": 2770360
@@ -5492,6 +5853,7 @@
    "desc": "Funciona na versão 1.0",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010096b0213d6000.jpg",
    "check": {
     "file": "010096b0213d6000/romfs/Data/sharedassets0.assets",
     "size": 270263276
@@ -5507,6 +5869,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100dc701a388000.jpg",
    "check": {
     "file": "0100DC701A388000/romfs/ui/translate.lua",
     "size": 6321832
@@ -5522,6 +5885,7 @@
    "desc": "Funciona na versão 1.0.1 do jogo",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100c27011544000.jpg",
    "check": {
     "file": "0100C27011544000/romfs/Data/resources.assets",
     "size": 6330504
@@ -5537,6 +5901,7 @@
    "desc": "Funciona na versão 1.0.5",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01007b102141a000.jpg",
    "check": {
     "file": "01007b102141a000/romfs/script.p3a",
     "size": 35618677
@@ -5552,6 +5917,7 @@
    "desc": "Funcionando na versão 1.0.2",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100d3c010de8000.jpg",
    "check": {
     "file": "0100d3c010de8000/romfs/data/text/dat_en/t_active.tbl",
     "size": 130340
@@ -5567,6 +5933,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01001920156c2000.jpg",
    "check": {
     "file": "01001920156c2000/romfs/scena_us/00sys.bin",
     "size": 991
@@ -5582,6 +5949,7 @@
    "desc": "Funcionando no update 1.01",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100B08023EB8000.jpg",
    "check": {
     "file": "0100B08023EB8000/romfs/Data/resources.assets",
     "size": 140294956
@@ -5597,6 +5965,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100aa400a238000.jpg",
    "check": {
     "file": "0100AA400A238000/romfs/Stretch/Content/Paks/Stretch-Switch_P.pak",
     "size": 1978118
@@ -5612,6 +5981,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010049901d4d6000.jpg",
    "check": {
     "file": "010049901D4D6000/romfs/data/resources.assets",
     "size": 1088658
@@ -5627,6 +5997,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010045f01d4d8000.jpg",
    "check": {
     "file": "010045F01D4D8000/romfs/data/resources.assets",
     "size": 112220460
@@ -5642,6 +6013,7 @@
    "desc": "Funcionando na versão 1.2.1 do jogo - Versão Omega da tradução.",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100e2401cf82000.jpg",
    "check": {
     "file": "0100E2401CF82000/romfs/Data/resouces.assets",
     "size": 17726584
@@ -5657,6 +6029,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010092a00d43c000.jpg",
    "check": {
     "file": "010092A00D43C000/romfs/Content/Talos/50_455351_00_All.gro",
     "size": 93661125
@@ -5672,6 +6045,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010029200b6aa000.jpg",
    "check": {
     "file": "010029200b6aa000/romfs/WD_All_Rus_Tolma4Team.ttarch2",
     "size": 62239907
@@ -5687,6 +6061,7 @@
    "desc": "Funcionando na versão 1.0",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100f7a023f14000.jpg",
    "check": {
     "file": "0100f7a023f14000/romfs/Data/StreamingAssets/aa/Switch/loca_en_assets_all.bundle",
     "size": 2051676
@@ -5702,6 +6077,7 @@
    "desc": "Funcionando na versão 1.0.7",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100f7a023f14000.jpg",
    "check": {
     "file": "0100F7A023F14000/romfs/Data/StreamingAssets/aa/Switch/loca_es_assets_all.bundle",
     "size": 3346160
@@ -5717,6 +6093,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100605008268000.jpg",
    "check": {
     "file": "0100605008268000/romfs/buildnumber.txt",
     "size": 8
@@ -5732,6 +6109,7 @@
    "desc": "Funciona nas versões 1.0.1 e 1.0.2 do jogo",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100c7601cdac000.jpg",
    "check": {
     "file": "0100C7601CDAC000/romfs/Data/StreamingAssets/aa/catalog.json",
     "size": 126425
@@ -5747,6 +6125,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100e8901e74c000.jpg",
    "check": {
     "file": "0100e8901e74c000/romfs/data/text/dat/t_text.tbl",
     "size": 34929
@@ -5762,6 +6141,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010024601bb16000.jpg",
    "check": {
     "file": "010024601BB16000/romfs/1/TEXT/PT/EULA.TXT",
     "size": 492
@@ -5777,6 +6157,7 @@
    "desc": "Funcionando no update 1.0.7",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010024601bb16000.jpg",
    "check": {
     "file": "010024601bb16000/romfs/1/TRACKS/EN/22.OGG",
     "size": 1066605
@@ -5792,6 +6173,7 @@
    "desc": "Funcionando no update 1.0.4",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100bc101c896000.jpg",
    "check": {
     "file": "0100bc101c896000/romfs/4/TRACKS/EN/1.OGG",
     "size": 40865
@@ -5807,6 +6189,7 @@
    "desc": "Tradução feita com base no idioma espanhol (America Latina), altere o idioma para surtir efeito. O idioma pode ser forçado pelo DBI em: DBI > Jogos instalados > Aperte A no Tomodachi Life > + > Forçar Idioma > Espanhol (Latin American).",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010051f0207b2000.jpg",
    "check": {
     "file": "010051f0207b2000/romfs/Mals/USes.Product.100.sarc.zs",
     "size": 642958
@@ -5822,6 +6205,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010051f0207b2000.jpg",
    "check": {
     "file": "010051f0207b2000/romfs/Mals/USen.Product.100.sarc.zs",
     "size": 639991
@@ -5837,6 +6221,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010090400d366000.jpg",
    "check": {
     "file": "010090400D366000/romfs/CONSOLELOC/EN_US.LANGUAGE",
     "size": 2520564
@@ -5852,6 +6237,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100d850131b0000.jpg",
    "check": {
     "file": "0100D850131B0000/romfs/options.ini",
     "size": 156
@@ -5867,6 +6253,7 @@
    "desc": "Funcionando na versão 1.0.6",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01002c9022770000.jpg",
    "check": {
     "file": "01002c9022770000/romfs/table_en/t_text.tbl",
     "size": 82599
@@ -5882,6 +6269,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100fc101513e000.jpg",
    "check": {
     "file": "0100FC101513E000/romfs/TrainLife/Content/FMOD/Switch/Voice.bank",
     "size": 18104032
@@ -5897,6 +6285,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100d7800e9e0000.jpg",
    "check": {
     "file": "0100d7800e9e0000/romfs/Trials of Mana/Content/Paks/Trials of Mana-Switch_1_TPKG_P.pak",
     "size": 20161762
@@ -5912,6 +6301,7 @@
    "desc": "Funcionando somente com a versão 1.0.0",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100cc80140f8000.jpg",
    "check": {
     "file": "0100CC80140F8000/romfs/Newera/Content/Paks/Newera-Switch_TRPKG_v_0.1.0_P.pak",
     "size": 65848090
@@ -5927,6 +6317,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100d9000a930000.jpg",
    "check": {
     "file": "0100d9000a930000/romfs/patch1.fbq",
     "size": 270271
@@ -5942,6 +6333,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010064e00a932000.jpg",
    "check": {
     "file": "010064E00A932000/romfs/patch3.fbq",
     "size": 17043309
@@ -5957,6 +6349,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100dec00a934000.jpg",
    "check": {
     "file": "0100DEC00A934000/romfs/patch1.fbq",
     "size": 16624851
@@ -5972,6 +6365,7 @@
    "desc": "Funcionando no update 1.0.4",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01004950197B2000.jpg",
    "check": {
     "file": "01004950197B2000/romfs/Data/resources.assets",
     "size": 21227128
@@ -5987,6 +6381,7 @@
    "desc": "Funciona na versão 2.0.4",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01006dd00fe16000.jpg",
    "check": {
     "file": "01006dd00fe16000/romfs/PU/Content/Paks/PKGMOD_P.pak",
     "size": 282116
@@ -6002,6 +6397,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100bbf0027ec000.jpg",
    "check": {
     "file": "0100BBF0027EC000/romfs/nativeNXx64/app/arc_us/mess/mess_resident.arc",
     "size": 457713
@@ -6014,12 +6410,13 @@
    ]
   },
   {
-   "name": "Undertale",
-   "url": "https://mega.nz/file/IsYXCCKI#4KXr4KPYePP6ozBmE_drDLvi9k5MoEYUnxXTEUX0IQY",
+   "name": "Undertale (Por CostelaBR e Eduardo Mommrsso)",
+   "url": "https://mega.nz/file/Q2gWjZLD#QFvA_5tAz6yQ2ezsiKRkxTPUiPwtLaSAI1HzA_tom-Q",
    "size": "44.2 MB",
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010080b00ad66000.jpg",
    "check": {
     "file": "010080B00AD66000/romfs/game.win",
     "size": 78016272
@@ -6035,6 +6432,7 @@
    "desc": "Funcionando no update 1.0.4 do jogo, não usar outro update",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010069401adb8000.jpg",
    "check": {
     "file": "010069401adb8000/romfs/Unicorn_US.CPK",
     "size": 4794104
@@ -6050,6 +6448,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100e5d00cc0c000.jpg",
    "check": {
     "file": "0100E5D00CC0C000/romfs/NVNKits/Data.kit",
     "size": 1509189
@@ -6065,6 +6464,7 @@
    "desc": "Funcionando na atualização 1.0.7",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010019c023004000.jpg",
    "check": {
     "file": "010019C023004000/romfs/assets/locales/text.en.translation",
     "size": 30062
@@ -6080,6 +6480,7 @@
    "desc": "Funcionando na versão 1.0.1",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100caf00b744000.jpg",
    "check": {
     "file": "0100CAF00B744000/romfs/data/mx/game_info_field.mxe",
     "size": 313152
@@ -6095,6 +6496,7 @@
    "desc": "Funciona na versão 1.0.1",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100bae01eea0000.jpg",
    "check": {
     "file": "0100BAE01EEA0000/romfs/varlet/Content/Paks/PKG_PAK_P.pak",
     "size": 4085396
@@ -6110,6 +6512,7 @@
    "desc": "Tradução só funciona na versão - 2024.01.10",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01002f20193c6000.jpg",
    "check": {
     "file": "01002F20193C6000/romfs/Data/resouces.assets",
     "size": 3857116
@@ -6125,6 +6528,7 @@
    "desc": "Funcionando na versão 1.0.2",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010071400f836000.jpg",
    "check": {
     "file": "010071400F836000/romfs/Data/StreamingAssets/Switch/asset_text_en",
     "size": 605963
@@ -6140,6 +6544,7 @@
    "desc": "Funcionando na versão 1.0.2",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010071400f836000.jpg",
    "check": {
     "file": "010071400F836000/romfs/Data/StreamingAssets/Switch/asset_text_en",
     "size": 616087
@@ -6155,6 +6560,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100e71018d1a000.jpg",
    "check": {
     "file": "0100E71018D1A000/romfs/Data/StreamingAssets/aa/Switch/scriptableobject_assets_all_b32b146fa55ee0e432fd412ee5831708.bundle",
     "size": 74708072
@@ -6170,6 +6576,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100d9d011e3c000.jpg",
    "check": {
     "file": "0100D9D011E3C000/romfs/Languages/lang_common.json",
     "size": 1132347
@@ -6185,6 +6592,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100de2016376000.jpg",
    "check": {
     "file": "0100DE2016376000/romfs/DataStreamingAssets/aa/catalog.json",
     "size": 1165646
@@ -6200,6 +6608,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010044000f7f2000.jpg",
    "check": {
     "file": "010044000F7F2000/romfs/Data/resources.assets",
     "size": 17214364
@@ -6215,6 +6624,7 @@
    "desc": "Funciona na versão 1.0.2",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01009370231d2000.jpg",
    "check": {
     "file": "01009370231d2000/romfs/Data/StreamingAssets/Data/Mbb/EN/MBB00103.mbb",
     "size": 52752
@@ -6230,6 +6640,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01001ae005166000.jpg",
    "check": {
     "file": "01001AE005166000/romfs/DataNX/Language/AllTextBra64.bin",
     "size": 173068
@@ -6245,6 +6656,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100e95004039002.jpg",
    "check": {
     "file": "0100e95004039002/romfs/bdat/gb/bf01030100_ms.bdat",
     "size": 1484
@@ -6260,6 +6672,7 @@
    "desc": "Funcionando no update 2.2.0, Pix para doações: xenoblade.brasil@gmail.com",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010074f013262000.jpg",
    "check": {
     "file": "010074F013262000/romfs/bdat/gb/game/dlc.bdat",
     "size": 23640
@@ -6275,6 +6688,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100ff500e34a000.jpg",
    "check": {
     "file": "0100FF500E34A000/romfs/bdat/gb/bdat_common_ms.bdat",
     "size": 433888
@@ -6290,6 +6704,7 @@
    "desc": "Funcionando no update 1.0.2",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100453019aa8000.jpg",
    "check": {
     "file": "0100453019AA8000/romfs/bdat/us/common_ms.bdat",
     "size": 4730776
@@ -6305,6 +6720,7 @@
    "desc": "Requer update 1.7.8260",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01006ca00e9fa000.jpg",
    "check": {
     "file": "01006CA00E9FA000/romfs/Data/resources.assets",
     "size": 168180488
@@ -6320,6 +6736,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010029f01ba3e000.jpg",
    "check": {
     "file": "010029F01BA3E000/romfs/SWD7/Content/Paks/pakchunk0-Switch_MIL_P.pak",
     "size": 83502303
@@ -6335,6 +6752,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010076b0101a0000.jpg",
    "check": {
     "file": "010076B0101A0000/romfs/Data/resources.assets",
     "size": 8601968
@@ -6350,6 +6768,7 @@
    "desc": "Funcionando na atualização 2.2.0",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010086C00AF7C000.jpg",
    "check": {
     "file": "010086C00AF7C000/romfs/data/common/text/text_all.cpk",
     "size": 17277920
@@ -6365,6 +6784,7 @@
    "desc": "Requer update 1.0.2",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010002d00632e000.jpg",
    "check": {
     "file": "010002D00632E000/romfs/processed/text/ui_en.strings",
     "size": 5223
@@ -6380,6 +6800,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100f110029c8000.jpg",
    "check": {
     "file": "0100F110029C8000/romfs/Data/StreamingAssets/AssetBundles/text.switch.en_gb",
     "size": 72961
@@ -6395,6 +6816,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010022f00da66000.jpg",
    "check": {
     "file": "010022F00DA66000/romfs/Data/sharedassets0.assets",
     "size": 5431100
@@ -6410,6 +6832,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01006000040c2000.jpg",
    "check": {
     "file": "01006000040C2000/romfs/PJ033/Content/Paks/PJ033-Switch_P.pak",
     "size": 362184
@@ -6425,6 +6848,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100bac01e57e000.jpg",
    "check": {
     "file": "0100bac01e57e000/romfs/script_eng/ani/b0000.dat",
     "size": 407908
@@ -6440,6 +6864,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01007ef00011e000.jpg",
    "check": {
     "file": "01007EF00011E000/romfs/dublagem.bin",
     "size": 33
@@ -6455,6 +6880,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01006bb00c6f0000.jpg",
    "check": {
     "file": "01006BB00C6F0000/romfs/region_common/ui/StartUp.arc",
     "size": 3541304
@@ -6473,6 +6899,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01006bb00c6f0000.jpg",
    "check": {
     "file": "01006BB00C6F0000/romfs/region_common/ui/StartUp.arc",
     "size": 6327160
@@ -6488,6 +6915,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01002da013484000.jpg",
    "check": {
     "file": "01002DA013484000/romfs/Layout/DemoTitle.arc",
     "size": 497152
@@ -6503,6 +6931,7 @@
    "desc": "Funcionado ate a versão 1.4.2 do jogo com a tradução oficial! Não usem cheats ou liguem modulos juntos pois isso vai fazer com o que jogo de crash",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100f2c0115b6000.jpg",
    "check": {
     "file": "0100F2C0115B6000/romfs/voice_only",
     "size": 14
@@ -6520,6 +6949,7 @@
    "desc": "Funcionando na versão 1.0.34 do jogo",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100726014352000.jpg",
    "check": {
     "file": "0100726014352000/exefs/main",
     "size": 18099789
@@ -6535,6 +6965,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01008ba02525a000.jpg",
    "check": {
     "file": "01008BA02525A000/romfs/Dispatch/Content/Paks/pakchunk0-Switch_p.pak",
     "size": 1203
@@ -6550,6 +6981,7 @@
    "desc": "Necessário estar na versão 1.4.0 do jogo",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100dca0064a6000.jpg",
    "check": {
     "file": "0100DCA0064A6000/exefs/main",
     "size": 25707821
@@ -6565,6 +6997,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100317013770000.jpg",
    "check": {
     "file": "0100317013770000/cheats/29c71f06d781eff1.txt",
     "size": 296
@@ -6580,6 +7013,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010019401051c000.jpg",
    "check": {
     "file": "010019401051C000/romfs/Movies/IntroMovie.webm",
     "size": 6639
@@ -6595,6 +7029,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/010093801237c000.jpg",
    "check": {
     "file": "010093801237C000/romfs/config.ini",
     "size": 87238
@@ -6610,6 +7045,7 @@
    "desc": "Mod para evoluir sem usar trade. ATENÇÃO: Não usar com TRADUÇÃO",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100f43008c44000.jpg",
    "check": {
     "file": "0100F43008C44000/romfs/arc/data.trpfd",
     "size": 7969176
@@ -6625,6 +7061,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01009fb016286000.jpg",
    "check": {
     "file": "01009FB016286000/romfs/raw/sound/Music03_S3K.acb",
     "size": 13280
@@ -6640,6 +7077,7 @@
    "desc": "Necessário estar na versão 1.3.0 do jogo",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100000000010000.jpg",
    "check": {
     "file": "0100000000010000/exefs/main",
     "size": 20383429
@@ -6655,6 +7093,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100c2801f22c000.jpg",
    "check": {
     "file": "0100C2801F22C000/romfs/Data/StreamingAssets/RAWDATA/MOVIE/AM_MEP_010_010.usm",
     "size": 92849216
@@ -6670,6 +7109,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100fe701475a000.jpg",
    "check": {
     "file": "0100FE701475A000/romfs/Content/2d/Animations/Bosses/Slash/SlashTexture.zxnb",
     "size": 202121
@@ -6685,6 +7125,7 @@
    "desc": "Mod que remove as duas telas do efeito 3D e deixa transmitir imagem para a dock. Funcionando na versão base do emulador.",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100bfc01d976000.jpg",
    "check": {
     "file": "0100BFC01D976000/romfs/bootapp/resources/scripts/sys/sysingame.lua",
     "size": 20472
@@ -6700,6 +7141,7 @@
    "desc": "Mod que troca os personagens pelo Turma da Mônica.",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/0100A6300150C000.jpg",
    "check": {
     "file": "0100A6300150C000/romfs/atlas/Main.png",
     "size": 7992381
@@ -6715,6 +7157,7 @@
    "desc": "",
    "dest": "/atmosphere/contents/",
    "type": "zip",
+   "icon": "https://costelabr.xyz/icons/01006bb00c6f0000.jpg",
    "check": {
     "file": "01006BB00C6F0000/romfs/region_common/shader/postprocess.bfsha",
     "size": 2966464
@@ -6727,10 +7170,18 @@
  ],
  "toolbox": [
   {
-   "name": "Akira v0.6.3",
-   "size": "12.7 MB",
+   "name": "Aio-Updater v2.23.3",
+   "size": "3.31 MB",
+   "desc": "Atualizador all-in-one.",
+   "url": "https://github.com/HamletDuFromage/aio-switch-updater/releases/download/2.23.3/aio-switch-updater.zip",
+   "type": "zip",
+   "dest": "/"
+  },
+  {
+   "name": "Akira v0.6.5",
+   "size": "7.87 MB",
    "desc": "Um fork do Chiaki para Nintendo Switch.",
-   "url": "https://github.com/xlanor/akira/releases/download/v0.6.3/akira-0.6.3.zip",
+   "url": "https://github.com/chiaki-ng/akira/releases/download/v0.6.5/akira-0.6.5.zip",
    "type": "zip",
    "dest": "/"
   },
@@ -6743,12 +7194,28 @@
    "dest": "/switch/AmiiboGenerator/AmiiboGenerator.nro"
   },
   {
-   "name": "Amiigo v2.4.1",
-   "size": "8.42 MB",
+   "name": "Amiigo v2.5.0",
+   "size": "8.72 MB",
    "desc": "UI de Emulação de Amiibo para Nintendo Switch",
-   "url": "https://github.com/CompSciOrBust/Amiigo/releases/download/2.4.1/Amiigo.nro",
+   "url": "https://github.com/CompSciOrBust/Amiigo/releases/download/2.5.0/Amiigo.nro",
    "type": "nro",
    "dest": "/switch/Amiigo.nro"
+  },
+  {
+   "name": "ARMSX2 v3.0.0",
+   "size": "34 MB",
+   "desc": "Emulador de PS2 para Nintendo Switch",
+   "url": "https://mega.nz/file/hmx3yCqZ#FJ2H-AK9vtNdFuuV_6k4HZZ230vF6XRuDKI8AxbQ9yo",
+   "type": "zip",
+   "dest": "/switch/"
+  },
+  {
+   "name": "Awoo Installer v1.3.6",
+   "size": "6.02 MB",
+   "desc": "Instalador de NSP/NSZ/XCI.",
+   "url": "https://github.com/Huntereb/Awoo-Installer/releases/download/1.3.6/Awoo-Installer.zip",
+   "type": "zip",
+   "dest": "/"
   },
   {
    "name": "BattleShip (Super Smash Bros. Port) v1.3",
@@ -6759,6 +7226,30 @@
    "dest": "/"
   },
   {
+   "name": "Cemu v1.2.0",
+   "size": "38.9 MB",
+   "desc": "Emulador de Nintendo Wii U para Nintendo Switch",
+   "url": "https://mega.nz/file/9vhmnIBR#h-pKq-enDok0QvAg2D-Xmn_G3v-9BFLyZ_WM_HlRvSA",
+   "type": "zip",
+   "dest": "/switch/"
+  },
+  {
+   "name": "CyberFoil v1.4.6",
+   "size": "6.43 MB",
+   "desc": "Homebrew de instalção de arquivos.",
+   "url": "https://mega.nz/file/t7RyTR4Y#dvBzXjpwzQK-WARzUMOSRHxBgiBg86Etzk9RvoLHvHE",
+   "type": "zip",
+   "dest": "/"
+  },
+  {
+   "name": "DBI v912",
+   "size": "7.48 MB",
+   "desc": "DBI traduzido para PT-BR",
+   "url": "https://github.com/Yorunokyujitsu/DBIPatcher/releases/download/912/dbi_ptbr.zip",
+   "type": "zip",
+   "dest": "/switch/DBI/"
+  },
+  {
    "name": "Dekopon v2.2.2",
    "size": "35.2 MB",
    "desc": "Emulador de 3DS baseado no emulador Azahar",
@@ -6767,12 +7258,20 @@
    "dest": "/switch/dekopon/dekopon.nro"
   },
   {
-   "name": "Dusklight (Twilight Princess Port) v1.4.1.0-test ( Tico version )",
-   "size": "49.5 MB",
-   "desc": "Port do Projeto Dusk para Nintendo Switch (Rom não inclusa)",
-   "url": "https://github.com/givethesourceplox/dusklight-NX/releases/download/v1.4.1.0-test/dusk.nro",
-   "type": "nro",
-   "dest": "/switch/dusk/dusk.nro"
+   "name": "Dolphin NX v1.1.0",
+   "size": "18.2 MB",
+   "desc": "Emulador de Gamecube para Nintendo Switch",
+   "url": "https://mega.nz/file/NuIBXSqD#tQBToM8Y0vMJ7ruXD6wOV3r9itafgaX6GVcuzaWBOFo",
+   "type": "zip",
+   "dest": "/"
+  },
+  {
+   "name": "DrasticDS v1.1.2",
+   "size": "23.7 MB",
+   "desc": "Emulador de Nintendo DS para Nintendo Switch, baseado na versão Android do DrasticDS",
+   "url": "https://mega.nz/file/MmZk0YaK#kNRaK1UA5KK8qiionof0K--OlS6EcGDWUqXE7bEVcDo",
+   "type": "zip",
+   "dest": "/"
   },
   {
    "name": "Dusklight (Twilight Princess Port) v1.4.3 ( HayatoG version )",
@@ -6791,12 +7290,28 @@
    "dest": "/switch/Edizon/Edizon.nro"
   },
   {
+   "name": "Emuiibo v1.1.3",
+   "size": "615 KB",
+   "desc": "Emulador de Amiibo para Nintendo Switch.",
+   "url": "https://github.com/CostelaCNX/emuiibo/releases/download/1.1.3/emuiibo.zip",
+   "type": "zip",
+   "dest": "/"
+  },
+  {
    "name": "Fizeau v2.8.2+r7",
    "size": "848 KB",
    "desc": "Ajuste a cor da tela do seu Nintendo Switch.",
    "url": "https://github.com/ppkantorski/Fizeau/releases/download/v2.8.2%2Br7/Fizeau.ovl",
    "type": "ovl",
    "dest": "/switch/.overlays/Fizeau.ovl"
+  },
+  {
+   "name": "Forwarder Manager v1.0.0",
+   "size": "4.32 MB",
+   "desc": "Crie atalho para seus jogos de emuladores. (Retroarch, OpenBOR, PPSSPP, etc)",
+   "url": "https://github.com/CostelaCNX/forwarder-manager/releases/download/v1.0.0/forwarder-manager-v1.0.0.zip",
+   "type": "zip",
+   "dest": "/"
   },
   {
    "name": "FPSLocker v3.3.2",
@@ -6855,6 +7370,22 @@
    "dest": "/switch/JKSV/JKSV.nro"
   },
   {
+   "name": "JKSV Cloud v1.0.3",
+   "size": "4.97 MB",
+   "desc": "JKSV Cloud é um fork independente do JKSV, criado para facilitar backups de saves do Nintendo Switch em um servidor Nextcloud.",
+   "url": "https://mega.nz/file/AqZ3EZSR#xCK3dXXonR1yBZOPZzrzr76dM_MyiEb3bqyhHAP7DnE",
+   "type": "zip",
+   "dest": "/"
+  },
+  {
+   "name": "Lighthouse (Banjo Kazooie Port) v1.0.3",
+   "size": "6.66 MB",
+   "desc": "Port do Banjo Kazooie para Nintendo Switch (Rom não inclusa)",
+   "url": "https://mega.nz/file/kmxUVTRA#j1Zvz851ZODOYHHHXk5WdOYIWTlaisibxiMAgdo5qE0",
+   "type": "zip",
+   "dest": "/switch/"
+  },
+  {
    "name": "LunaxNX v0.3.3",
    "size": "12.6 MB",
    "desc": "Cliente de Xbox Remote Play, Xbox Cloud Gaming e PlayStation Remote Play para Nintendo Switch",
@@ -6887,10 +7418,10 @@
    "dest": "/switch/Meruem/Meruem.nro"
   },
   {
-   "name": "Mission Control v0.15.2",
-   "size": "190 KB",
+   "name": "Mission Control v0.16.1",
+   "size": "200 KB",
    "desc": "Suporte a controles Bluetooth adicionais via sysmodule.",
-   "url": "https://github.com/ndeadly/MissionControl/releases/download/v0.15.2/MissionControl-0.15.2-master-d3941d43.zip",
+   "url": "https://github.com/ndeadly/MissionControl/releases/download/v0.16.1/MissionControl-0.16.1-master-47e5d82e.zip",
    "type": "zip",
    "dest": "/"
   },
@@ -6901,6 +7432,14 @@
    "url": "https://github.com/XITRIX/Moonlight-Switch/releases/download/v1.5.0/Moonlight-Switch.nro",
    "type": "nro",
    "dest": "/switch/Moonlight-Switch/Moonlight-Switch.nro"
+  },
+  {
+   "name": "NetherSX2 v1.3.0",
+   "size": "47.4 MB",
+   "desc": "Emulador de PS2 para Nintendo Switch",
+   "url": "https://mega.nz/file/4mQwTTLD#V6KN7TDUfV-wiDhXC111yC5FzNh-aE4ozI6EuvSoaTw",
+   "type": "zip",
+   "dest": "/"
   },
   {
    "name": "NexPS v1.1",
@@ -6967,10 +7506,10 @@
    "dest": "/switch/OpenBOR/OpenBOR.nro"
   },
   {
-   "name": "Pipensx v1.5.1",
-   "size": "17.3 MB",
+   "name": "Pipensx v1.6.6",
+   "size": "38.1 MB",
    "desc": "Client Torrent para Nintendo Switch com diversas funcionalidades e controle através de HTTP.",
-   "url": "https://github.com/i3sey/pipensx/releases/download/1.6.0/pipensx.nro",
+   "url": "https://gitlab.com/api/v4/projects/88330126/packages/generic/pipensx/1.6.6/pipensx.nro",
    "type": "nro",
    "dest": "/switch/pipensx/pipensx.nro"
   },
@@ -6979,6 +7518,14 @@
    "size": "7.74 MB",
    "desc": "Gerenciador de pokemons entre jogos da franquia.",
    "url": "https://github.com/Insektaure/pkHouse/releases/download/1.10.6/pkHouse.zip",
+   "type": "zip",
+   "dest": "/"
+  },
+  {
+   "name": "PortNX v2.2.0",
+   "size": "6.0 MB",
+   "desc": "Baixe os Ports para Nintendo Switch diretamente do seu console com o PortNX",
+   "url": "https://github.com/CostelaCNX/PortNX/releases/download/v2.2.0/PortNX-v2.2.0.zip",
    "type": "zip",
    "dest": "/"
   },
@@ -6997,6 +7544,14 @@
    "url": "https://github.com/masagrator/SaltyNX/releases/download/1.9.3/SaltyNX.zip",
    "type": "zip",
    "dest": "/"
+  },
+  {
+   "name": "ShieldFoil",
+   "size": "12 MB",
+   "desc": "Instalador ",
+   "url": "https://github.com/CostelaCNX/DBIPatcher/releases/download/810/ShieldFoil.nro",
+   "type": "nro",
+   "dest": "/switch/ShieldFoil/ShieldFoil.nro"
   },
   {
    "name": "Sphaira v1.0.7",
@@ -7071,6 +7626,14 @@
    "dest": "/"
   },
   {
+   "name": "Sys-ScreenUploader v0.0.10",
+   "size": "566 KB",
+   "desc": "Upload automático de capturas de tela para um servidor remoto.",
+   "url": "https://github.com/CostelaCNX/sys-screenuploader/releases/download/v0.0.10/sys-screenuploader.zip",
+   "type": "zip",
+   "dest": "/"
+  },
+  {
    "name": "Sys-Tune v2.1.0+r3",
    "size": "520 KB",
    "desc": "Player de audio em plano de fundo para o Nintendo Switch.",
@@ -7085,6 +7648,14 @@
    "url": "https://github.com/ppkantorski/ovl-sysmodules/releases/download/v1.5.3/ovlSysmodules.ovl",
    "type": "ovl",
    "dest": "/switch/.overlays/ovlSysmodules.ovl"
+  },
+  {
+   "name": "TelegramNX v1.0.0",
+   "size": "43 MB",
+   "desc": "Client do Telegram para Nintendo Switch",
+   "url": "https://github.com/CostelaCNX/TelegramNX/releases/download/v1.0.0/telegramnx.nro",
+   "type": "nro",
+   "dest": "/switch/telegramnx/telegramnx.nro"
   },
   {
    "name": "Themezer v3.2.1",
@@ -7133,6 +7704,14 @@
    "url": "https://github.com/NaGaa95/Vita3K-nx/releases/download/1.3.1/Vita3K.nro",
    "type": "nro",
    "dest": "/switch/vita3k/Vita3K.nro"
+  },
+  {
+   "name": "Warmboot Fix 23.5.0",
+   "size": "7.52 KB",
+   "desc": "Fix para quem tem atualizou o modo original e ficou sem modo repouso no desbloqueio!",
+   "url": "https://github.com/CostelaCNX/DBIPatcher/releases/download/810/warmboot_mariko.zip",
+   "type": "zip",
+   "dest": "/"
   }
  ]
 }

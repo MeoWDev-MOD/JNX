@@ -1,15 +1,15 @@
 <p align="center"><img src="images/logo.png" width="180" alt="JNX"></p>
 
-# JNX 23.5.0-3
+# JNX 23.6.0-0
 
 🌐 **[Ler em português](README.md)**
 
-Free homebrew pack for the Nintendo Switch (firmware 23.5.0), in Brazilian Portuguese.
+Free homebrew pack for the Nintendo Switch (firmware 23.6.0), in Brazilian Portuguese.
 If you paid for it, you were scammed.
 
 ## Download
 
-Download `JNX-23.5.0-3.zip` from the [**Releases**](../../releases/latest) tab and extract **all of its contents to the root of the SD card**.
+Download `JNX-23.6.0-0.zip` from the [**Releases**](../../releases/latest) tab and extract **all of its contents to the root of the SD card**.
 
 ## Installation
 
@@ -24,7 +24,7 @@ Download `JNX-23.5.0-3.zip` from the [**Releases**](../../releases/latest) tab a
 
 ## What is in the pack
 
-Atmosphère 1.12.2, Hekate 6.5.5 + Nyx (pt-BR), JNX Updater 3.8.2, Sphaira, AIO Switch Updater, Goldleaf, Checkpoint, JKSV,
+Atmosphère 1.12.3, Hekate 6.5.6 + Nyx (pt-BR), JNX Updater 3.8.3, Sphaira, DBI, AIO Switch Updater, Goldleaf, Checkpoint, JKSV,
 NX-Shell, NX-Activity-Log, Ultrahand, sys-clk, Status Monitor, EdiZon, emuiibo, Mission Control, sys-con, Nexus Manager and TegraExplorer,
 among others.
 
